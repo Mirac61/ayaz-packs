@@ -138,6 +138,23 @@
       }
     },
     {
+      "id": "kanagawa-dragon",
+      "name": "Kanagawa Dragon",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Kanagawa's darker variant, after Hokusai's ink",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-dragon/theme.json",
+        "sha256": "7925159d5f0064da4fda34b8d64c53c53f1fee428f052319076d1f40c614572f",
+        "size": 835
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-dragon/preview.png",
+        "sha256": "f77d76ec026c188586c654dda653fd8eb0ffd4394725ae177b3c578e628cbfe0",
+        "size": 1506
+      }
+    },
+    {
       "id": "kanagawa-lotus",
       "name": "Kanagawa Lotus",
       "version": "1.0.0",

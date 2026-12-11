@@ -1,0 +1,37 @@
+{
+  "id": "kanagawa-dragon",
+  "name": "Kanagawa Dragon",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Kanagawa's darker variant, after Hokusai's ink",
+  "extends": "graphite",
+  "license": "MIT",
+  "source": "https://github.com/rebelot/kanagawa.nvim",
+  "ui": {
+    "bg0": "#181616",
+    "bgSidebar": "#1d1c19",
+    "bgTabs": "#12120f",
+    "bg1": "#1d1c19",
+    "bg2": "#282727",
+    "hover": "#2d2c2a",
+    "overlay": "#1d1c19",
+    "accent": "#8ba4b0",
+    "fg1": "#c5c9c5",
+    "fg2": "#a6a69c",
+    "fg3": "#7a8382",
+    "fg4": "#625e5a"
+  },
+  "syntax": {
+    "keyword": "#a292a3",
+    "string": "#87a987",
+    "comment": "#625e5a",
+    "fn": "#8ba4b0",
+    "number": "#b98d7b",
+    "type": "#c4b28a"
+  },
+  "terminal": {
+    "background": "#181616",
+    "foreground": "#c5c9c5",
+    "cursor": "#c5c9c5"
+  }
+}

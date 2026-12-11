@@ -14,6 +14,7 @@ projects; each `theme.json` names its `license` and `source`, and this list sums
 | `github-light` | GitHub Light | GitHub (Primer) | MIT | https://github.com/primer/github-vscode-theme |
 | `gruvbox-light` | Gruvbox Light | Pavel Pertsev | MIT | https://github.com/morhetz/gruvbox |
 | `kanagawa-lotus` | Kanagawa Lotus | rebelot | MIT | https://github.com/rebelot/kanagawa.nvim |
+| `kanagawa-dragon` | Kanagawa Dragon | rebelot | MIT | https://github.com/rebelot/kanagawa.nvim |
 | `material-palenight` | Material Palenight | Material Theme | MIT | https://github.com/material-theme/vsc-material-theme |
 | `night-owl` | Night Owl | Sarah Drasner | MIT | https://github.com/sdras/night-owl-vscode-theme |
 | `one-dark` | One Dark | Atom | MIT | https://github.com/atom/one-dark-syntax |
