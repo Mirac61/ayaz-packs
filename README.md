@@ -16,7 +16,7 @@ icons/<id>/preview.png     optional
 
 ## Add a pack
 
-1. Create `themes/<id>/` with a `theme.json` (see [`themes/frost`](themes/frost)) and, if you
+1. Create `themes/<id>/` with a `theme.json` (see [`themes/dracula`](themes/dracula)) and, if you
    like, a preview.
 2. Add an entry to `index.json` with `id`, `name`, `version`, `author`, `description` and the
    URL of `theme.json`.

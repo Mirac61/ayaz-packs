@@ -1,0 +1,32 @@
+{
+  "id": "catppuccin-latte",
+  "name": "Catppuccin Latte",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Catppuccin for daylight, the light partner of the built-in Mocha",
+  "extends": "paper",
+  "ui": {
+    "bg0": "#eff1f5",
+    "bgSidebar": "#e6e9ef",
+    "bgTabs": "#dce0e8",
+    "bg1": "#eff1f5",
+    "bg2": "#e6e9ef",
+    "hover": "#ccd0da",
+    "overlay": "#e6e9ef",
+    "accent": "#1e66f5",
+    "fg1": "#4c4f69",
+    "fg2": "#5c5f77",
+    "fg3": "#6c6f85",
+    "fg4": "#7c7f93"
+  },
+  "syntax": {
+    "keyword": "#8839ef",
+    "string": "#40a02b",
+    "comment": "#9ca0b0"
+  },
+  "terminal": {
+    "background": "#eff1f5",
+    "foreground": "#4c4f69",
+    "cursor": "#1e66f5"
+  }
+}

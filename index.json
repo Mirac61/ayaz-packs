@@ -2,105 +2,54 @@
   "version": 1,
   "themes": [
     {
-      "id": "ember",
-      "name": "Ember",
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
       "version": "1.0.0",
       "author": "Mirac61",
-      "description": "Warm charcoal with a low ember glow",
+      "description": "Catppuccin for daylight, the light partner of the built-in Mocha",
       "theme": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/ember/theme.json",
-        "sha256": "91aebf7fd03a9ea61b1e6c34fe8e28e25721f47b6686b9686ff8d5cf2a0b467c",
-        "size": 659
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/catppuccin-latte/theme.json",
+        "sha256": "e64cdfc34959fa4bed76106fe905dc7d23a5a3fec7e39e3ae5451814b8feceff",
+        "size": 707
       },
       "preview": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/ember/preview.png",
-        "sha256": "63f5e3e3a6c4a7640bc917dc4919fb6f7506767ede5f5658d0bd3d090980d284",
-        "size": 1511
-      }
-    },
-    {
-      "id": "frost",
-      "name": "Frost",
-      "version": "1.0.0",
-      "author": "Mirac61",
-      "description": "Winter night with colder highlights",
-      "theme": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/frost/theme.json",
-        "sha256": "e5c6b8affcf85b1fb4f78552cb8d8b18fcace4d4686dba35d46cd6277e2e4748",
-        "size": 655
-      },
-      "preview": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/frost/preview.png",
-        "sha256": "ea3366224b2cab12ccd41779bdeba58c363592a819c3a4d472a944c7ce961ce0",
-        "size": 1510
-      }
-    },
-    {
-      "id": "moss",
-      "name": "Moss",
-      "version": "1.0.0",
-      "author": "Mirac61",
-      "description": "Forest floor with soft green light",
-      "theme": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/moss/theme.json",
-        "sha256": "de6bc6b8cbdff2edbfebea1ad6b4e559c19bf9d4d4830c9f627804ecbfd87eac",
-        "size": 652
-      },
-      "preview": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/moss/preview.png",
-        "sha256": "ec34a7e9327e82fab572ca1b7c2c62b9f8534b29e15c0258fcbef156fb3ae71c",
-        "size": 1507
-      }
-    },
-    {
-      "id": "noir",
-      "name": "Noir",
-      "version": "1.0.0",
-      "author": "Mirac61",
-      "description": "Black and white, nothing in between",
-      "theme": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/noir/theme.json",
-        "sha256": "557a739e2877af25f1a760ddc5641a76e7b70f2b2bcc8acaa7cc3584207922f2",
-        "size": 657
-      },
-      "preview": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/noir/preview.png",
-        "sha256": "15aeb613ec85f999da4b1c6d22a1458726231733a7048f5afe1da2982dd83c62",
-        "size": 1500
-      }
-    },
-    {
-      "id": "parchment",
-      "name": "Parchment",
-      "version": "1.0.0",
-      "author": "Mirac61",
-      "description": "Warm paper for daylight",
-      "theme": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/parchment/theme.json",
-        "sha256": "eff43de0250f70ae22fe47b2c2ec720afcafa3589a955279a103cfccc1d90601",
-        "size": 652
-      },
-      "preview": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/parchment/preview.png",
-        "sha256": "99e7d1c9cf166f796771303599e0ebe9d1971b65074e8ac09961091b36dce1c9",
-        "size": 1510
-      }
-    },
-    {
-      "id": "tide",
-      "name": "Tide",
-      "version": "1.0.0",
-      "author": "Mirac61",
-      "description": "Deep water with teal light from above",
-      "theme": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/tide/theme.json",
-        "sha256": "b5cb2eeaf2f31346e5b497b1609123a2cfb269be00d3fe6b3d7cb9d154759420",
-        "size": 658
-      },
-      "preview": {
-        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/tide/preview.png",
-        "sha256": "99b77b916f7ad2a2d39c1e01a81a32743aedcccebe240f13d50fa89986a5766f",
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/catppuccin-latte/preview.png",
+        "sha256": "528f7eb9a46b48422e6ee57a2e00e5637ae1848837d0bdd8d14c9b4bdaf8fa34",
         "size": 1509
+      }
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The dark theme everyone recognizes: purple, pink and a warm foreground",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/dracula/theme.json",
+        "sha256": "7f062b3819422e64f8182aafd3174c639fb04a9e31667ec6d984e0f03f979310",
+        "size": 719
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/dracula/preview.png",
+        "sha256": "f44b4ec034f22f00816107c05ae304d215e7e0fd2128a8431b8cd4a568124951",
+        "size": 1505
+      }
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Muted rose and pine on a deep base",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/rose-pine/theme.json",
+        "sha256": "b7d6cb1c7604cfb0c4726b59d2dc731a2f24fa28ccbd29d54dbad90e5fb992b1",
+        "size": 667
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/rose-pine/preview.png",
+        "sha256": "aa24bed43374d067fc382fabff359c34241936439a84237b74feaf85dd2e0722",
+        "size": 1507
       }
     }
   ],

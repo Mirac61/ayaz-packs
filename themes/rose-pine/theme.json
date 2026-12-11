@@ -1,0 +1,32 @@
+{
+  "id": "rose-pine",
+  "name": "Rosé Pine",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Muted rose and pine on a deep base",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#191724",
+    "bgSidebar": "#1f1d2e",
+    "bgTabs": "#16141f",
+    "bg1": "#1f1d2e",
+    "bg2": "#26233a",
+    "hover": "#26233a",
+    "overlay": "#1f1d2e",
+    "accent": "#c4a7e7",
+    "fg1": "#e0def4",
+    "fg2": "#908caa",
+    "fg3": "#6e6a86",
+    "fg4": "#6e6a86"
+  },
+  "syntax": {
+    "keyword": "#c4a7e7",
+    "string": "#f6c177",
+    "comment": "#6e6a86"
+  },
+  "terminal": {
+    "background": "#191724",
+    "foreground": "#e0def4",
+    "cursor": "#e0def4"
+  }
+}

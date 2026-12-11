@@ -1,0 +1,33 @@
+{
+  "id": "dracula",
+  "name": "Dracula",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "The dark theme everyone recognizes: purple, pink and a warm foreground",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#282a36",
+    "bgSidebar": "#21222c",
+    "bgTabs": "#191a21",
+    "bg1": "#282a36",
+    "bg2": "#343746",
+    "hover": "#44475a",
+    "overlay": "#21222c",
+    "accent": "#bd93f9",
+    "fg1": "#f8f8f2",
+    "fg2": "#d6d6d0",
+    "fg3": "#a8a8b3",
+    "fg4": "#6272a4"
+  },
+  "syntax": {
+    "keyword": "#ff79c6",
+    "string": "#f1fa8c",
+    "comment": "#6272a4",
+    "fn": "#50fa7b"
+  },
+  "terminal": {
+    "background": "#282a36",
+    "foreground": "#f8f8f2",
+    "cursor": "#f8f8f2"
+  }
+}
