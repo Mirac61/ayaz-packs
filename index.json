@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "frost",
+      "name": "Frost",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Winter night with colder highlights",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/frost/theme.json",
+        "sha256": "e5c6b8affcf85b1fb4f78552cb8d8b18fcace4d4686dba35d46cd6277e2e4748",
+        "size": 655
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/frost/preview.png",
+        "sha256": "ea3366224b2cab12ccd41779bdeba58c363592a819c3a4d472a944c7ce961ce0",
+        "size": 1510
+      }
+    }
+  ],
+  "icons": []
+}
