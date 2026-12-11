@@ -1,0 +1,32 @@
+{
+  "id": "parchment",
+  "name": "Parchment",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Warm paper for daylight",
+  "extends": "paper",
+  "ui": {
+    "bg0": "#f4efe6",
+    "bgSidebar": "#efe8dc",
+    "bgTabs": "#e9e1d4",
+    "bg1": "#faf6ee",
+    "bg2": "#f0e9dd",
+    "hover": "#e6ddcd",
+    "overlay": "#f7f2e9",
+    "accent": "#a0522d",
+    "fg1": "#2f2a24",
+    "fg2": "#554d43",
+    "fg3": "#75695c",
+    "fg4": "#8b7f71"
+  },
+  "syntax": {
+    "keyword": "#8a4b8f",
+    "string": "#4a7c59",
+    "comment": "#9b8f80"
+  },
+  "terminal": {
+    "background": "#f4efe6",
+    "foreground": "#2f2a24",
+    "cursor": "#a0522d"
+  }
+}

@@ -2,6 +2,23 @@
   "version": 1,
   "themes": [
     {
+      "id": "ember",
+      "name": "Ember",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Warm charcoal with a low ember glow",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/ember/theme.json",
+        "sha256": "91aebf7fd03a9ea61b1e6c34fe8e28e25721f47b6686b9686ff8d5cf2a0b467c",
+        "size": 659
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/ember/preview.png",
+        "sha256": "63f5e3e3a6c4a7640bc917dc4919fb6f7506767ede5f5658d0bd3d090980d284",
+        "size": 1511
+      }
+    },
+    {
       "id": "frost",
       "name": "Frost",
       "version": "1.0.0",
@@ -16,6 +33,74 @@
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/frost/preview.png",
         "sha256": "ea3366224b2cab12ccd41779bdeba58c363592a819c3a4d472a944c7ce961ce0",
         "size": 1510
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Forest floor with soft green light",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/moss/theme.json",
+        "sha256": "de6bc6b8cbdff2edbfebea1ad6b4e559c19bf9d4d4830c9f627804ecbfd87eac",
+        "size": 652
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/moss/preview.png",
+        "sha256": "ec34a7e9327e82fab572ca1b7c2c62b9f8534b29e15c0258fcbef156fb3ae71c",
+        "size": 1507
+      }
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Black and white, nothing in between",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/noir/theme.json",
+        "sha256": "557a739e2877af25f1a760ddc5641a76e7b70f2b2bcc8acaa7cc3584207922f2",
+        "size": 657
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/noir/preview.png",
+        "sha256": "15aeb613ec85f999da4b1c6d22a1458726231733a7048f5afe1da2982dd83c62",
+        "size": 1500
+      }
+    },
+    {
+      "id": "parchment",
+      "name": "Parchment",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Warm paper for daylight",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/parchment/theme.json",
+        "sha256": "eff43de0250f70ae22fe47b2c2ec720afcafa3589a955279a103cfccc1d90601",
+        "size": 652
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/parchment/preview.png",
+        "sha256": "99e7d1c9cf166f796771303599e0ebe9d1971b65074e8ac09961091b36dce1c9",
+        "size": 1510
+      }
+    },
+    {
+      "id": "tide",
+      "name": "Tide",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Deep water with teal light from above",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/tide/theme.json",
+        "sha256": "b5cb2eeaf2f31346e5b497b1609123a2cfb269be00d3fe6b3d7cb9d154759420",
+        "size": 658
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/tide/preview.png",
+        "sha256": "99b77b916f7ad2a2d39c1e01a81a32743aedcccebe240f13d50fa89986a5766f",
+        "size": 1509
       }
     }
   ],
