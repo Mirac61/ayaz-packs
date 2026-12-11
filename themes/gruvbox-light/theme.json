@@ -31,5 +31,7 @@
     "background": "#fbf1c7",
     "foreground": "#3c3836",
     "cursor": "#3c3836"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/morhetz/gruvbox"
 }

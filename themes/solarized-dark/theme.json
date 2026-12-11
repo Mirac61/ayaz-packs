@@ -31,5 +31,7 @@
     "background": "#002b36",
     "foreground": "#839496",
     "cursor": "#93a1a1"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/altercation/solarized"
 }

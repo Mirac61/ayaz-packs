@@ -16,7 +16,7 @@ RAW = "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/"
 COLOR = re.compile(r"^(#([0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})|(rgb|hsl)a?\([^()]*\)|transparent)$", re.I)
 ID = re.compile(r"^[a-z0-9-]{1,32}$")
 KEYS = json.loads((Path(__file__).parent / "theme-keys.json").read_text())
-THEME_FIELDS = {"id", "name", "version", "author", "description", "extends", "ui", "syntax", "terminal"}
+THEME_FIELDS = {"id", "name", "version", "author", "description", "license", "source", "extends", "ui", "syntax", "terminal"}
 ICON_FIELDS = {"id", "name", "version", "author", "description", "file", "folder", "symbol"}
 
 errors = []
@@ -90,6 +90,9 @@ def check_theme(entry):
         return
     if spec.get("id") != eid:
         fail(f'{what}: "id" in theme.json must be "{eid}"')
+    for key in ("license", "source"):
+        if not isinstance(spec.get(key), str) or not spec.get(key).strip():
+            fail(f"{what}: {key} must name the palette's licence or where it comes from")
     if spec.get("extends") not in KEYS["builtinThemes"]:
         fail(f'{what}: "extends" must name a built-in theme, one of {", ".join(KEYS["builtinThemes"])}')
     for part in ("ui", "syntax", "terminal"):

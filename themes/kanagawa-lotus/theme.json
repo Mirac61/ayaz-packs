@@ -1,0 +1,37 @@
+{
+  "id": "kanagawa-lotus",
+  "name": "Kanagawa Lotus",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Kanagawa's light variant, after Hokusai's palette",
+  "extends": "paper",
+  "license": "MIT",
+  "source": "https://github.com/rebelot/kanagawa.nvim",
+  "ui": {
+    "bg0": "#f2ecbc",
+    "bgSidebar": "#e5ddb0",
+    "bgTabs": "#dcd5ac",
+    "bg1": "#f2ecbc",
+    "bg2": "#e5ddb0",
+    "hover": "#dcd5ac",
+    "overlay": "#e5ddb0",
+    "accent": "#4d699b",
+    "fg1": "#545464",
+    "fg2": "#716e61",
+    "fg3": "#8a8980",
+    "fg4": "#8a8980"
+  },
+  "syntax": {
+    "keyword": "#624c83",
+    "string": "#6f894e",
+    "comment": "#8a8980",
+    "fn": "#4d699b",
+    "number": "#b35b79",
+    "type": "#b35b79"
+  },
+  "terminal": {
+    "background": "#f2ecbc",
+    "foreground": "#545464",
+    "cursor": "#4d699b"
+  }
+}

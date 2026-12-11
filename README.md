@@ -17,7 +17,7 @@ icons/<id>/preview.png     optional
 ## Add a pack
 
 1. Create `themes/<id>/` with a `theme.json` (see [`themes/dracula`](themes/dracula)) and, if you
-   like, a preview.
+   like, a preview. `license` and `source` are required; add the row to [`CREDITS.md`](CREDITS.md).
 2. Add an entry to `index.json` with `id`, `name`, `version`, `author`, `description` and the
    URL of `theme.json`.
 3. `python3 scripts/check.py --update` fills in `size` and `sha256`, `python3 scripts/check.py`

@@ -31,5 +31,7 @@
     "background": "#011627",
     "foreground": "#d6deeb",
     "cursor": "#80a4c2"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/sdras/night-owl-vscode-theme"
 }

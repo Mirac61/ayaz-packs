@@ -31,5 +31,7 @@
     "background": "#282a36",
     "foreground": "#f8f8f2",
     "cursor": "#f8f8f2"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/dracula/dracula-theme"
 }

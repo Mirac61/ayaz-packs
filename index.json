@@ -9,8 +9,8 @@
       "description": "Ayu's warm dark",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/ayu-dark/theme.json",
-        "sha256": "e6f20263337b9fed2b176919fdddc6a5a6b751ea0faf73a3a30048cb00a51804",
-        "size": 714
+        "sha256": "b34fde919b645bb4adaa7f3bdc367fe4cf731c5e95159d8572ac6e33fbc6de7a",
+        "size": 789
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/ayu-dark/preview.png",
@@ -26,8 +26,8 @@
       "description": "Catppuccin for daylight, the light partner of the built-in Mocha",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/catppuccin-latte/theme.json",
-        "sha256": "ded1b2573ec0bf70cd9b53bedf2ca5c7fa663f8973cae345048f3b60c062acc6",
-        "size": 776
+        "sha256": "541a726921ee340738626b8a99b7ed237b6892e01915593a2da12c51aab622f0",
+        "size": 852
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/catppuccin-latte/preview.png",
@@ -43,8 +43,8 @@
       "description": "The classic purple dark",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/dracula/theme.json",
-        "sha256": "45c7e34022a8f135e9e71193c99f7649ae6188a59ebd13ff977d4125dcc31fc2",
-        "size": 720
+        "sha256": "3df0fcce807a4270c365d1e255abda979d7fb03ae8c8ae67a4266218f5283709",
+        "size": 796
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/dracula/preview.png",
@@ -60,8 +60,8 @@
       "description": "Green forest tones for the evening",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/everforest-dark/theme.json",
-        "sha256": "b9201440516e854e67ceac6b35dec97fa8fa57296eb58a1752ef642632988907",
-        "size": 747
+        "sha256": "f4dd5d829b2fe24c67b30fe7487d092d48b79446b38397c0a71b5c5aca36a838",
+        "size": 820
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/everforest-dark/preview.png",
@@ -77,8 +77,8 @@
       "description": "Green forest tones for daylight",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/everforest-light/theme.json",
-        "sha256": "84a7320bcbb55073188df002ab604b6607a25eb030e070b055182bcdaf37ef4c",
-        "size": 743
+        "sha256": "ec7ff12118b36ad4103f43d0794e7a24edee87fb4ccd075891cc21b22cc99761",
+        "size": 816
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/everforest-light/preview.png",
@@ -94,8 +94,8 @@
       "description": "GitHub's dark palette",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/github-dark/theme.json",
-        "sha256": "c62fb67fbbbdf967547791f9335f810a3a0f69f8300a61a6dc051c27f7e651a2",
-        "size": 726
+        "sha256": "b304a0f77c21d1629472c1747a0b5f9ed01e1268a27b8b44e59cd68bf5278dcb",
+        "size": 807
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/github-dark/preview.png",
@@ -111,8 +111,8 @@
       "description": "GitHub's light palette",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/github-light/theme.json",
-        "sha256": "03cc15ad1504732a5c9744ea0237aa6e615998bcffffba40121888a4558a16e3",
-        "size": 726
+        "sha256": "97b3909ba0dc40b6dabfe831d115577c450476737a47991137774b70391acbe6",
+        "size": 807
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/github-light/preview.png",
@@ -128,13 +128,30 @@
       "description": "Gruvbox's warm light",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/gruvbox-light/theme.json",
-        "sha256": "0849641be69380a73dddacc3cfc05e51455268b6b0baee5f68233b515ad18d27",
-        "size": 726
+        "sha256": "9b9e54c02710ef446a43141c1f5ad2bdae4b877abd9b8d1b3266c23a8e041887",
+        "size": 796
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/gruvbox-light/preview.png",
         "sha256": "4c925b7b9f6b84204a964b8b4a15bf9c681aea99e333761ebeefd3b239d940c9",
         "size": 1507
+      }
+    },
+    {
+      "id": "kanagawa-lotus",
+      "name": "Kanagawa Lotus",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Kanagawa's light variant, after Hokusai's palette",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-lotus/theme.json",
+        "sha256": "fb6bc1296cc3202954765cd53b8edc77ef38feb6153d2d07e592a27d7b490e15",
+        "size": 833
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-lotus/preview.png",
+        "sha256": "df4bad5d0a638938298557a08147348ce152d81362f4507bf18b35e1c6524488",
+        "size": 1508
       }
     },
     {
@@ -145,8 +162,8 @@
       "description": "Material's palenight",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/material-palenight/theme.json",
-        "sha256": "42126eecf84c88b21cd9938845789ca1de43a3c7d060ec78ade1390d3ba1b4b2",
-        "size": 739
+        "sha256": "4c12e7a93ec495f1fe7e55672a126d5ab68f64ce15d9f18812758288ad4ad800",
+        "size": 827
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/material-palenight/preview.png",
@@ -162,8 +179,8 @@
       "description": "Sarah Drasner's Night Owl",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/night-owl/theme.json",
-        "sha256": "3b368c90758e6f3f40dd3d54f65218e420142d87347a667724594d2d67b96264",
-        "size": 726
+        "sha256": "751cefec1eeb44c638abe6749ead0e38b29422a8488c7baf674a3fccdb8d1f55",
+        "size": 809
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/night-owl/preview.png",
@@ -179,8 +196,8 @@
       "description": "Atom's One Dark",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/one-dark/theme.json",
-        "sha256": "afb7eb43e2ff1fc63d494035f8daeed935cf742b653c3d8303907af8a0810a33",
-        "size": 714
+        "sha256": "26bc99dc4dc52751e8116e1d18cf8a3319177cf5f4e8068a5cfd5bde5732e84b",
+        "size": 789
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/one-dark/preview.png",
@@ -196,8 +213,8 @@
       "description": "Atom's One Light",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/one-light/theme.json",
-        "sha256": "e104340edbc46afc9c94c2a6eb3a80d77da57fd848f33d823ddb3947c648e4cd",
-        "size": 714
+        "sha256": "054e1576aaa7b07265a035587148c31e37959dca0dae69a7bbfd63e244751b6e",
+        "size": 790
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/one-light/preview.png",
@@ -213,8 +230,8 @@
       "description": "Muted rose and pine on a deep base",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/rose-pine/theme.json",
-        "sha256": "7636e27e42291161d651cddd502189cd04ffee6cb696c3eafed4de91fb68ae00",
-        "size": 736
+        "sha256": "f052c5dd4801afca6cce0da524c3a39d11c8a3efd81bf1f99bc8e30bcd4b331c",
+        "size": 816
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/rose-pine/preview.png",
@@ -230,8 +247,8 @@
       "description": "Ethan Schoonover's Solarized, dark",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/solarized-dark/theme.json",
-        "sha256": "745e85186aa4c41b2bfcbeaa20e329bdab0cd9895c6c0d5d6c98165e4e0256fb",
-        "size": 745
+        "sha256": "9a5758a6d7921b0d828e31ea3c363971f6e7fc69d1491ff9ab0dff3d245bf732",
+        "size": 821
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/solarized-dark/preview.png",
@@ -247,8 +264,8 @@
       "description": "Ethan Schoonover's Solarized, light",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/solarized-light/theme.json",
-        "sha256": "7d0dcbe7489d84bfa5ab3d740df73bcc91abbe20eb72f34012a9828fc147aa69",
-        "size": 745
+        "sha256": "374c4573bdb78f3ed3f57341c2bbe0b545f963238ab575dd58c92478b314b05d",
+        "size": 821
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/solarized-light/preview.png",

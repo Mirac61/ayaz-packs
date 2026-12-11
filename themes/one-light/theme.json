@@ -31,5 +31,7 @@
     "background": "#fafafa",
     "foreground": "#383a42",
     "cursor": "#4078f2"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/atom/one-light-syntax"
 }

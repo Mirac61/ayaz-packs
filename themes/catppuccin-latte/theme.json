@@ -31,5 +31,7 @@
     "background": "#eff1f5",
     "foreground": "#4c4f69",
     "cursor": "#1e66f5"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/catppuccin/catppuccin"
 }

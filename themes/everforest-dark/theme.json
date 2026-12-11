@@ -31,5 +31,7 @@
     "background": "#2d353b",
     "foreground": "#d3c6aa",
     "cursor": "#d3c6aa"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/sainnhe/everforest"
 }

@@ -31,5 +31,7 @@
     "background": "#0b0e14",
     "foreground": "#bfbdb6",
     "cursor": "#e6b450"
-  }
+  },
+  "license": "MIT",
+  "source": "https://github.com/ayu-theme/ayu-colors"
 }
