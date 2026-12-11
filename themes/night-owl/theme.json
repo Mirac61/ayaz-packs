@@ -1,0 +1,35 @@
+{
+  "id": "night-owl",
+  "name": "Night Owl",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Sarah Drasner's Night Owl",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#011627",
+    "bgSidebar": "#01111d",
+    "bgTabs": "#01111d",
+    "bg1": "#011627",
+    "bg2": "#0b2942",
+    "hover": "#0f3457",
+    "overlay": "#01111d",
+    "accent": "#82aaff",
+    "fg1": "#d6deeb",
+    "fg2": "#a7b4c8",
+    "fg3": "#7a8fa6",
+    "fg4": "#637777"
+  },
+  "syntax": {
+    "keyword": "#c792ea",
+    "string": "#ecc48d",
+    "comment": "#637777",
+    "fn": "#82aaff",
+    "number": "#f78c6c",
+    "type": "#ffcb8b"
+  },
+  "terminal": {
+    "background": "#011627",
+    "foreground": "#d6deeb",
+    "cursor": "#80a4c2"
+  }
+}

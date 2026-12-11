@@ -1,0 +1,35 @@
+{
+  "id": "ayu-dark",
+  "name": "Ayu Dark",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Ayu's warm dark",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#0b0e14",
+    "bgSidebar": "#0d1017",
+    "bgTabs": "#0b0e14",
+    "bg1": "#0f131a",
+    "bg2": "#131721",
+    "hover": "#1c2230",
+    "overlay": "#0d1017",
+    "accent": "#e6b450",
+    "fg1": "#bfbdb6",
+    "fg2": "#a5a29c",
+    "fg3": "#8a8880",
+    "fg4": "#565b66"
+  },
+  "syntax": {
+    "keyword": "#ff8f40",
+    "string": "#aad94c",
+    "comment": "#565b66",
+    "fn": "#ffb454",
+    "number": "#d2a6ff",
+    "type": "#59c2ff"
+  },
+  "terminal": {
+    "background": "#0b0e14",
+    "foreground": "#bfbdb6",
+    "cursor": "#e6b450"
+  }
+}

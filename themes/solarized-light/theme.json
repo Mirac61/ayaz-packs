@@ -1,0 +1,35 @@
+{
+  "id": "solarized-light",
+  "name": "Solarized Light",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Ethan Schoonover's Solarized, light",
+  "extends": "paper",
+  "ui": {
+    "bg0": "#fdf6e3",
+    "bgSidebar": "#eee8d5",
+    "bgTabs": "#eee8d5",
+    "bg1": "#fdf6e3",
+    "bg2": "#eee8d5",
+    "hover": "#e6dfc9",
+    "overlay": "#eee8d5",
+    "accent": "#268bd2",
+    "fg1": "#586e75",
+    "fg2": "#657b83",
+    "fg3": "#839496",
+    "fg4": "#93a1a1"
+  },
+  "syntax": {
+    "keyword": "#859900",
+    "string": "#2aa198",
+    "comment": "#93a1a1",
+    "fn": "#268bd2",
+    "number": "#d33682",
+    "type": "#b58900"
+  },
+  "terminal": {
+    "background": "#fdf6e3",
+    "foreground": "#657b83",
+    "cursor": "#657b83"
+  }
+}

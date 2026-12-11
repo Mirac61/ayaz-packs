@@ -1,0 +1,35 @@
+{
+  "id": "gruvbox-light",
+  "name": "Gruvbox Light",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Gruvbox's warm light",
+  "extends": "paper",
+  "ui": {
+    "bg0": "#fbf1c7",
+    "bgSidebar": "#f2e5bc",
+    "bgTabs": "#ebdbb2",
+    "bg1": "#fbf1c7",
+    "bg2": "#f2e5bc",
+    "hover": "#e8dcb2",
+    "overlay": "#f2e5bc",
+    "accent": "#af3a03",
+    "fg1": "#3c3836",
+    "fg2": "#504945",
+    "fg3": "#665c54",
+    "fg4": "#928374"
+  },
+  "syntax": {
+    "keyword": "#9d0006",
+    "string": "#79740e",
+    "comment": "#928374",
+    "fn": "#427b58",
+    "number": "#8f3f71",
+    "type": "#b57614"
+  },
+  "terminal": {
+    "background": "#fbf1c7",
+    "foreground": "#3c3836",
+    "cursor": "#3c3836"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "one-light",
+  "name": "One Light",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Atom's One Light",
+  "extends": "paper",
+  "ui": {
+    "bg0": "#fafafa",
+    "bgSidebar": "#f0f0f1",
+    "bgTabs": "#eaeaeb",
+    "bg1": "#fafafa",
+    "bg2": "#f0f0f1",
+    "hover": "#e5e5e6",
+    "overlay": "#f0f0f1",
+    "accent": "#4078f2",
+    "fg1": "#383a42",
+    "fg2": "#696c77",
+    "fg3": "#a0a1a7",
+    "fg4": "#a0a1a7"
+  },
+  "syntax": {
+    "keyword": "#a626a4",
+    "string": "#50a14f",
+    "comment": "#a0a1a7",
+    "fn": "#4078f2",
+    "number": "#986801",
+    "type": "#c18401"
+  },
+  "terminal": {
+    "background": "#fafafa",
+    "foreground": "#383a42",
+    "cursor": "#4078f2"
+  }
+}

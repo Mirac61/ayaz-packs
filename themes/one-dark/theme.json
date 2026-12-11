@@ -1,0 +1,35 @@
+{
+  "id": "one-dark",
+  "name": "One Dark",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Atom's One Dark",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#282c34",
+    "bgSidebar": "#21252b",
+    "bgTabs": "#21252b",
+    "bg1": "#282c34",
+    "bg2": "#2c313a",
+    "hover": "#3a3f4b",
+    "overlay": "#21252b",
+    "accent": "#61afef",
+    "fg1": "#abb2bf",
+    "fg2": "#9da5b4",
+    "fg3": "#7f848e",
+    "fg4": "#5c6370"
+  },
+  "syntax": {
+    "keyword": "#c678dd",
+    "string": "#98c379",
+    "comment": "#5c6370",
+    "fn": "#61afef",
+    "number": "#d19a66",
+    "type": "#e5c07b"
+  },
+  "terminal": {
+    "background": "#282c34",
+    "foreground": "#abb2bf",
+    "cursor": "#528bff"
+  }
+}

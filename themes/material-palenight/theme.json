@@ -1,0 +1,35 @@
+{
+  "id": "material-palenight",
+  "name": "Material Palenight",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Material's palenight",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#292d3e",
+    "bgSidebar": "#1e2132",
+    "bgTabs": "#1e2132",
+    "bg1": "#292d3e",
+    "bg2": "#32364a",
+    "hover": "#3a3f58",
+    "overlay": "#1e2132",
+    "accent": "#82aaff",
+    "fg1": "#a6accd",
+    "fg2": "#959cc0",
+    "fg3": "#7e85a8",
+    "fg4": "#676e95"
+  },
+  "syntax": {
+    "keyword": "#c792ea",
+    "string": "#c3e88d",
+    "comment": "#676e95",
+    "fn": "#82aaff",
+    "number": "#f78c6c",
+    "type": "#ffcb6b"
+  },
+  "terminal": {
+    "background": "#292d3e",
+    "foreground": "#a6accd",
+    "cursor": "#ffcc00"
+  }
+}

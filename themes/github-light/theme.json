@@ -1,0 +1,35 @@
+{
+  "id": "github-light",
+  "name": "GitHub Light",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "GitHub's light palette",
+  "extends": "paper",
+  "ui": {
+    "bg0": "#ffffff",
+    "bgSidebar": "#f6f8fa",
+    "bgTabs": "#f6f8fa",
+    "bg1": "#ffffff",
+    "bg2": "#f6f8fa",
+    "hover": "#eaeef2",
+    "overlay": "#f6f8fa",
+    "accent": "#0969da",
+    "fg1": "#1f2328",
+    "fg2": "#424a53",
+    "fg3": "#6e7781",
+    "fg4": "#6e7781"
+  },
+  "syntax": {
+    "keyword": "#cf222e",
+    "string": "#0a3069",
+    "comment": "#6e7781",
+    "fn": "#8250df",
+    "number": "#0550ae",
+    "type": "#953800"
+  },
+  "terminal": {
+    "background": "#ffffff",
+    "foreground": "#1f2328",
+    "cursor": "#0969da"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "everforest-dark",
+  "name": "Everforest Dark",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Green forest tones for the evening",
+  "extends": "graphite",
+  "ui": {
+    "bg0": "#2d353b",
+    "bgSidebar": "#272e33",
+    "bgTabs": "#232a2e",
+    "bg1": "#343f44",
+    "bg2": "#3d484d",
+    "hover": "#475258",
+    "overlay": "#272e33",
+    "accent": "#a7c080",
+    "fg1": "#d3c6aa",
+    "fg2": "#b4ac96",
+    "fg3": "#9aa58a",
+    "fg4": "#859289"
+  },
+  "syntax": {
+    "keyword": "#e67e80",
+    "string": "#a7c080",
+    "comment": "#859289",
+    "fn": "#a7c080",
+    "number": "#d699b6",
+    "type": "#dbbc7f"
+  },
+  "terminal": {
+    "background": "#2d353b",
+    "foreground": "#d3c6aa",
+    "cursor": "#d3c6aa"
+  }
+}

@@ -22,7 +22,10 @@
   "syntax": {
     "keyword": "#8839ef",
     "string": "#40a02b",
-    "comment": "#9ca0b0"
+    "comment": "#9ca0b0",
+    "fn": "#1e66f5",
+    "number": "#fe640b",
+    "type": "#df8e1d"
   },
   "terminal": {
     "background": "#eff1f5",
