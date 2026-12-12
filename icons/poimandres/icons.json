@@ -3,317 +3,721 @@
   "name": "Poimandres Icons",
   "version": "1.0.0",
   "author": "Mirac61",
-  "description": "The poimandres palette on the editor's devicon glyphs",
+  "description": "The poimandres palette on Nerd Font glyphs",
   "file": {
     "go": [
-      "",
+      "󰟓",
       "#add7ff"
-    ],
-    "c": [
-      "",
-      "#add7ff"
-    ],
-    "h": [
-      "",
-      "#add7ff"
-    ],
-    "cc": [
-      "",
-      "#add7ff"
-    ],
-    "cpp": [
-      "",
-      "#add7ff"
-    ],
-    "hpp": [
-      "",
-      "#add7ff"
-    ],
-    "js": [
-      "",
-      "#add7ff"
-    ],
-    "mjs": [
-      "",
-      "#add7ff"
-    ],
-    "jsx": [
-      "",
-      "#add7ff"
-    ],
-    "ts": [
-      "",
-      "#add7ff"
-    ],
-    "tsx": [
-      "",
-      "#add7ff"
-    ],
-    "html": [
-      "",
-      "#d0679d"
-    ],
-    "css": [
-      "",
-      "#d0679d"
-    ],
-    "json": [
-      "",
-      "#fffac2"
-    ],
-    "java": [
-      "",
-      "#add7ff"
-    ],
-    "md": [
-      "",
-      "#5e6687"
-    ],
-    "lua": [
-      "",
-      "#89ddff"
-    ],
-    "py": [
-      "",
-      "#89ddff"
-    ],
-    "cs": [
-      "",
-      "#add7ff"
-    ],
-    "csproj": [
-      "",
-      "#add7ff"
-    ],
-    "sln": [
-      "",
-      "#add7ff"
-    ],
-    "slnx": [
-      "",
-      "#add7ff"
-    ],
-    "axaml": [
-      "",
-      "#d0679d"
-    ],
-    "xaml": [
-      "",
-      "#d0679d"
-    ],
-    "cshtml": [
-      "",
-      "#d0679d"
-    ],
-    "razor": [
-      "",
-      "#add7ff"
-    ],
-    "rs": [
-      "",
-      "#add7ff"
-    ],
-    "sh": [
-      "",
-      "#89ddff"
-    ],
-    "zsh": [
-      "",
-      "#89ddff"
-    ],
-    "yml": [
-      "",
-      "#fffac2"
-    ],
-    "yaml": [
-      "",
-      "#fffac2"
-    ],
-    "toml": [
-      "",
-      "#fffac2"
-    ],
-    "lock": [
-      "",
-      "#89ddff"
     ],
     "mod": [
-      "",
+      "󰟓",
       "#89ddff"
     ],
     "sum": [
-      "",
+      "󰟓",
       "#89ddff"
     ],
-    "svg": [
-      "",
-      "#fffac2"
+    "rs": [
+      "󱘗",
+      "#add7ff"
     ],
-    "png": [
-      "",
-      "#fffac2"
+    "py": [
+      "󰌠",
+      "#89ddff"
     ],
-    "jpg": [
-      "",
-      "#fffac2"
+    "pyi": [
+      "󰌠",
+      "#add7ff"
     ],
-    "gif": [
-      "",
-      "#fffac2"
+    "c": [
+      "󰙱",
+      "#add7ff"
     ],
-    "pdf": [
-      "",
-      "#fffac2"
+    "h": [
+      "󰙱",
+      "#add7ff"
+    ],
+    "cc": [
+      "󰙲",
+      "#add7ff"
+    ],
+    "cpp": [
+      "󰙲",
+      "#add7ff"
+    ],
+    "cxx": [
+      "󰙲",
+      "#add7ff"
+    ],
+    "hpp": [
+      "󰙲",
+      "#add7ff"
+    ],
+    "hxx": [
+      "󰙲",
+      "#add7ff"
+    ],
+    "cs": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "csproj": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "sln": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "slnx": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "fs": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "fsx": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "vb": [
+      "󰌛",
+      "#add7ff"
+    ],
+    "java": [
+      "󰬷",
+      "#add7ff"
+    ],
+    "kt": [
+      "󱈙",
+      "#add7ff"
+    ],
+    "kts": [
+      "󱈙",
+      "#add7ff"
+    ],
+    "scala": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "groovy": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "gradle": [
+      "󱌣",
+      "#add7ff"
+    ],
+    "js": [
+      "󰌞",
+      "#add7ff"
+    ],
+    "mjs": [
+      "󰌞",
+      "#add7ff"
+    ],
+    "cjs": [
+      "󰌞",
+      "#add7ff"
+    ],
+    "jsx": [
+      "󰜈",
+      "#add7ff"
+    ],
+    "ts": [
+      "󰛦",
+      "#add7ff"
+    ],
+    "mts": [
+      "󰛦",
+      "#add7ff"
+    ],
+    "cts": [
+      "󰛦",
+      "#add7ff"
+    ],
+    "tsx": [
+      "󰜈",
+      "#add7ff"
     ],
     "vue": [
-      "",
+      "󰡄",
       "#add7ff"
     ],
     "svelte": [
-      "",
+      "󰈮",
+      "#add7ff"
+    ],
+    "astro": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "html": [
+      "󰌝",
+      "#d0679d"
+    ],
+    "htm": [
+      "󰌝",
+      "#add7ff"
+    ],
+    "axaml": [
+      "󰙳",
+      "#d0679d"
+    ],
+    "xaml": [
+      "󰙳",
+      "#d0679d"
+    ],
+    "cshtml": [
+      "󰌝",
+      "#d0679d"
+    ],
+    "razor": [
+      "󰌝",
+      "#add7ff"
+    ],
+    "css": [
+      "󰌜",
+      "#d0679d"
+    ],
+    "scss": [
+      "󰟬",
+      "#add7ff"
+    ],
+    "sass": [
+      "󰟬",
+      "#add7ff"
+    ],
+    "less": [
+      "󰌜",
+      "#add7ff"
+    ],
+    "styl": [
+      "󰌜",
+      "#add7ff"
+    ],
+    "json": [
+      "󰘦",
+      "#fffac2"
+    ],
+    "jsonc": [
+      "󰘦",
+      "#add7ff"
+    ],
+    "yml": [
+      "󰘦",
+      "#fffac2"
+    ],
+    "yaml": [
+      "󰘦",
+      "#fffac2"
+    ],
+    "taskfile.yml": [
+      "󰘦",
+      "#89ddff"
+    ],
+    "toml": [
+      "󱁻",
+      "#fffac2"
+    ],
+    "ini": [
+      "󰒓",
+      "#add7ff"
+    ],
+    "cfg": [
+      "󰒓",
+      "#add7ff"
+    ],
+    "conf": [
+      "󰒓",
+      "#add7ff"
+    ],
+    "env": [
+      "󰒓",
+      "#add7ff"
+    ],
+    "xml": [
+      "󰗀",
+      "#add7ff"
+    ],
+    "xsl": [
+      "󰗀",
+      "#add7ff"
+    ],
+    "md": [
+      "󰍔",
+      "#5e6687"
+    ],
+    "mdx": [
+      "󰍔",
+      "#add7ff"
+    ],
+    "rst": [
+      "󰽛",
+      "#add7ff"
+    ],
+    "txt": [
+      "󰦨",
+      "#5e6687"
+    ],
+    "log": [
+      "󰦨",
+      "#add7ff"
+    ],
+    "tex": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "adoc": [
+      "󰍔",
+      "#add7ff"
+    ],
+    "csv": [
+      "󰈘",
+      "#add7ff"
+    ],
+    "tsv": [
+      "󰈘",
+      "#add7ff"
+    ],
+    "sql": [
+      "󰆼",
+      "#add7ff"
+    ],
+    "graphql": [
+      "󰡷",
+      "#add7ff"
+    ],
+    "gql": [
+      "󰡷",
+      "#add7ff"
+    ],
+    "proto": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "sh": [
+      "󰯂",
+      "#89ddff"
+    ],
+    "bash": [
+      "󰯂",
+      "#add7ff"
+    ],
+    "zsh": [
+      "󰯂",
+      "#89ddff"
+    ],
+    "fish": [
+      "󰯂",
+      "#add7ff"
+    ],
+    "ps1": [
+      "󰨊",
+      "#add7ff"
+    ],
+    "bat": [
+      "󰆍",
+      "#add7ff"
+    ],
+    "cmd": [
+      "󰆍",
+      "#add7ff"
+    ],
+    "rb": [
+      "󰴭",
+      "#add7ff"
+    ],
+    "php": [
+      "󰌟",
+      "#add7ff"
+    ],
+    "swift": [
+      "󰛥",
+      "#add7ff"
+    ],
+    "m": [
+      "󰙱",
+      "#add7ff"
+    ],
+    "mm": [
+      "󰙲",
+      "#add7ff"
+    ],
+    "dart": [
+      "󰙱",
       "#add7ff"
     ],
     "ex": [
-      "",
+      "󰈮",
       "#add7ff"
     ],
     "exs": [
-      "",
+      "󰈮",
+      "#add7ff"
+    ],
+    "erl": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "hrl": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "hs": [
+      "󰲒",
+      "#add7ff"
+    ],
+    "lhs": [
+      "󰲒",
+      "#add7ff"
+    ],
+    "ml": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "mli": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "clj": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "cljs": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "cljc": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "lua": [
+      "󰢱",
+      "#89ddff"
+    ],
+    "pl": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "pm": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "r": [
+      "󰟔",
+      "#add7ff"
+    ],
+    "jl": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "zig": [
+      "󰈮",
       "#add7ff"
     ],
     "nim": [
-      "",
+      "󰈮",
       "#add7ff"
     ],
     "nims": [
-      "",
+      "󰈮",
       "#add7ff"
     ],
     "nimble": [
-      "",
+      "󰈮",
+      "#add7ff"
+    ],
+    "d": [
+      "󰈮",
+      "#add7ff"
+    ],
+    "v": [
+      "󰈮",
+      "#fffac2"
+    ],
+    "sv": [
+      "󰘚",
+      "#add7ff"
+    ],
+    "vhd": [
+      "󰍛",
+      "#add7ff"
+    ],
+    "vhdl": [
+      "󰍛",
       "#add7ff"
     ],
     "tf": [
-      "",
+      "󱁢",
       "#89ddff"
     ],
     "tfvars": [
-      "",
+      "󱁢",
       "#89ddff"
     ],
     "hcl": [
-      "",
-      "#89ddff"
-    ],
-    "txt": [
-      "",
-      "#5e6687"
-    ],
-    ".gitignore": [
-      "",
-      "#89ddff"
-    ],
-    ".gitattributes": [
-      "",
-      "#89ddff"
-    ],
-    "makefile": [
-      "",
+      "󱁢",
       "#89ddff"
     ],
     "dockerfile": [
-      "",
+      "󰡨",
+      "#89ddff"
+    ],
+    "makefile": [
+      "󱌣",
+      "#89ddff"
+    ],
+    "cmake": [
+      "󱌣",
+      "#add7ff"
+    ],
+    "lock": [
+      "󰌾",
       "#89ddff"
     ],
     "license": [
-      "",
+      "󰿃",
       "#5e6687"
     ],
-    "taskfile.yml": [
-      "",
+    ".gitignore": [
+      "󰊢",
       "#89ddff"
+    ],
+    ".gitattributes": [
+      "󰊢",
+      "#89ddff"
+    ],
+    ".editorconfig": [
+      "󰒓",
+      "#add7ff"
+    ],
+    "png": [
+      "󰈟",
+      "#fffac2"
+    ],
+    "jpg": [
+      "󰈟",
+      "#fffac2"
+    ],
+    "jpeg": [
+      "󰈟",
+      "#add7ff"
+    ],
+    "gif": [
+      "󰈟",
+      "#fffac2"
+    ],
+    "webp": [
+      "󰈟",
+      "#add7ff"
+    ],
+    "ico": [
+      "󰈟",
+      "#add7ff"
+    ],
+    "bmp": [
+      "󰈟",
+      "#add7ff"
+    ],
+    "svg": [
+      "󰜡",
+      "#fffac2"
+    ],
+    "pdf": [
+      "󰈦",
+      "#fffac2"
+    ],
+    "mp3": [
+      "󰝚",
+      "#add7ff"
+    ],
+    "wav": [
+      "󰝚",
+      "#add7ff"
+    ],
+    "ogg": [
+      "󰝚",
+      "#add7ff"
+    ],
+    "flac": [
+      "󰝚",
+      "#add7ff"
+    ],
+    "mp4": [
+      "󰎁",
+      "#add7ff"
+    ],
+    "mkv": [
+      "󰎁",
+      "#add7ff"
+    ],
+    "mov": [
+      "󰎁",
+      "#add7ff"
+    ],
+    "webm": [
+      "󰎁",
+      "#add7ff"
+    ],
+    "zip": [
+      "󰗄",
+      "#add7ff"
+    ],
+    "tar": [
+      "󰗄",
+      "#add7ff"
+    ],
+    "gz": [
+      "󰗄",
+      "#add7ff"
+    ],
+    "7z": [
+      "󰗄",
+      "#add7ff"
+    ],
+    "wasm": [
+      "󰍛",
+      "#add7ff"
+    ],
+    "ipynb": [
+      "󰠮",
+      "#fffac2"
     ]
   },
   "folder": {
     "src": [
-      "",
+      "",
       "#4b4f66"
     ],
-    "app": [
-      "",
+    "handler": [
+      "",
       "#4b4f66"
     ],
-    "internal": [
-      "",
+    "repository": [
+      "",
       "#4b4f66"
     ],
-    "cmd": [
-      "",
+    "service": [
+      "",
       "#4b4f66"
     ],
-    "pkg": [
-      "",
+    "models": [
+      "",
       "#4b4f66"
     ],
-    "lib": [
-      "",
-      "#4b4f66"
-    ],
-    "frontend": [
-      "",
+    "routes": [
+      "",
       "#4b4f66"
     ],
     "components": [
-      "",
-      "#4b4f66"
-    ],
-    "public": [
-      "",
-      "#4b4f66"
-    ],
-    "docs": [
-      "",
-      "#4b4f66"
-    ],
-    "doc": [
-      "",
-      "#4b4f66"
-    ],
-    "test": [
-      "",
+      "",
       "#4b4f66"
     ],
     "tests": [
-      "",
-      "#4b4f66"
-    ],
-    "testdata": [
-      "",
-      "#4b4f66"
-    ],
-    "e2e": [
-      "",
+      "",
       "#4b4f66"
     ],
     "scripts": [
-      "",
+      "",
+      "#4b4f66"
+    ],
+    "docs": [
+      "",
+      "#4b4f66"
+    ],
+    "app": [
+      "",
+      "#4b4f66"
+    ],
+    "internal": [
+      "",
+      "#4b4f66"
+    ],
+    "cmd": [
+      "",
+      "#4b4f66"
+    ],
+    "pkg": [
+      "",
+      "#4b4f66"
+    ],
+    "lib": [
+      "",
+      "#4b4f66"
+    ],
+    "frontend": [
+      "",
+      "#4b4f66"
+    ],
+    "public": [
+      "",
+      "#4b4f66"
+    ],
+    "doc": [
+      "",
+      "#4b4f66"
+    ],
+    "test": [
+      "",
+      "#4b4f66"
+    ],
+    "testdata": [
+      "",
+      "#4b4f66"
+    ],
+    "e2e": [
+      "",
       "#4b4f66"
     ],
     "build": [
-      "",
+      "",
       "#4b4f66"
     ],
     "bin": [
-      "",
+      "",
       "#4b4f66"
     ],
     ".github": [
-      "",
+      "",
       "#4b4f66"
     ],
     ".git": [
-      "",
+      "",
       "#d0679d"
+    ],
+    "config": [
+      "",
+      "#4b4f66"
+    ],
+    "api": [
+      "",
+      "#4b4f66"
+    ],
+    "utils": [
+      "",
+      "#4b4f66"
+    ],
+    "assets": [
+      "",
+      "#4b4f66"
+    ],
+    "database": [
+      "",
+      "#4b4f66"
+    ],
+    "db": [
+      "",
+      "#4b4f66"
+    ],
+    "migrations": [
+      "",
+      "#4b4f66"
+    ],
+    "store": [
+      "",
+      "#4b4f66"
     ]
   },
   "symbol": {
@@ -330,7 +734,7 @@
       "#add7ff"
     ],
     "package": [
-      "",
+      "",
       "#add7ff"
     ],
     "class": [

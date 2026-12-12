@@ -32,6 +32,6 @@
     "foreground": "#a6accd",
     "cursor": "#ffcc00"
   },
-  "license": "MIT",
-  "source": "https://github.com/material-theme/vsc-material-theme"
+  "license": "Apache-2.0",
+  "source": "https://github.com/vira-soft/vira-assets/commit/64acc5838d47f31d15317b9852f3c7db316e09c3"
 }
