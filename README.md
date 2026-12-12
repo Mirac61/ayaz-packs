@@ -14,12 +14,46 @@ icons/<id>/icons.json      an icon pack
 icons/<id>/preview.png     optional
 ```
 
-## Add a pack
+## Install a pack
+
+The editor reads the packs that are installed in its config folder (`~/.config/ayaz` on Linux,
+`~/Library/Application Support/ayaz` on macOS, `%AppData%\ayaz` on Windows):
+
+```
+<config>/themes/<id>/theme.json     a theme pack
+<config>/icons/<id>/icons.json       an icon pack
+```
+
+So a pack from this repository is installed by copying its file into that folder: `themes/dracula/theme.json`
+becomes `<config>/themes/dracula/theme.json`, `icons/nord/icons.json` becomes `<config>/icons/nord/icons.json`.
+The Settings window lists what it finds there: the **Themes** page its themes, the **Icon packs** tab its icon packs.
+
+## Add a theme pack
 
 1. Create `themes/<id>/` with a `theme.json` (see [`themes/dracula`](themes/dracula)) and, if you
    like, a preview. `license` and `source` are required; add the row to [`CREDITS.md`](CREDITS.md).
 2. Add an entry to `index.json` with `id`, `name`, `version`, `author`, `description` and the
    URL of `theme.json`.
+3. `python3 scripts/check.py --update` fills in `size` and `sha256`, `python3 scripts/check.py`
+   verifies the catalogue against the files.
+4. Open a pull request; CI runs the same check.
+
+## Add an icon pack
+
+1. Create `icons/<id>/` with an `icons.json` (see [`icons/devicons`](icons/devicons)) and, if you
+   like, a preview. The file holds three maps of `name → [glyph, color]`:
+
+   | Map | The name is | The glyph is |
+   |---|---|---|
+   | `file` | a file extension without the dot (`ts`), or a file name (`.gitignore`, `Makefile`) | a Nerd Font codepoint |
+   | `folder` | a folder name (`src`, `.git`) | a Nerd Font codepoint |
+   | `symbol` | an LSP symbol kind (`class`, `function`) | a Nerd Font codepoint |
+
+   The colour is a colour like `#7e9cd8`. A pack holds only these keys: `id`, `name`, `version`,
+   `author`, `description`, `file`, `folder`, `symbol`. The licence and the source of the palette
+   belong in [`CREDITS.md`](CREDITS.md).
+2. Add an entry to `index.json` with `id`, `name`, `version`, `author`, `description` and the
+   URL of `icons.json`.
 3. `python3 scripts/check.py --update` fills in `size` and `sha256`, `python3 scripts/check.py`
    verifies the catalogue against the files.
 4. Open a pull request; CI runs the same check.
