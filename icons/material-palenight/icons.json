@@ -1,0 +1,425 @@
+{
+  "id": "material-palenight",
+  "name": "Material Palenight Icons",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "The Material Palenight palette on the editor's devicon glyphs",
+  "file": {
+    "go": [
+      "",
+      "#ffcb6b"
+    ],
+    "c": [
+      "",
+      "#ffcb6b"
+    ],
+    "h": [
+      "",
+      "#ffcb6b"
+    ],
+    "cc": [
+      "",
+      "#ffcb6b"
+    ],
+    "cpp": [
+      "",
+      "#ffcb6b"
+    ],
+    "hpp": [
+      "",
+      "#ffcb6b"
+    ],
+    "js": [
+      "",
+      "#ffcb6b"
+    ],
+    "mjs": [
+      "",
+      "#ffcb6b"
+    ],
+    "jsx": [
+      "",
+      "#ffcb6b"
+    ],
+    "ts": [
+      "",
+      "#ffcb6b"
+    ],
+    "tsx": [
+      "",
+      "#ffcb6b"
+    ],
+    "html": [
+      "",
+      "#c792ea"
+    ],
+    "css": [
+      "",
+      "#c792ea"
+    ],
+    "json": [
+      "",
+      "#ffa066"
+    ],
+    "java": [
+      "",
+      "#ffcb6b"
+    ],
+    "md": [
+      "",
+      "#676e95"
+    ],
+    "lua": [
+      "",
+      "#82aaff"
+    ],
+    "py": [
+      "",
+      "#82aaff"
+    ],
+    "cs": [
+      "",
+      "#ffcb6b"
+    ],
+    "csproj": [
+      "",
+      "#ffcb6b"
+    ],
+    "sln": [
+      "",
+      "#ffcb6b"
+    ],
+    "slnx": [
+      "",
+      "#ffcb6b"
+    ],
+    "axaml": [
+      "",
+      "#c792ea"
+    ],
+    "xaml": [
+      "",
+      "#c792ea"
+    ],
+    "cshtml": [
+      "",
+      "#c792ea"
+    ],
+    "razor": [
+      "",
+      "#ffcb6b"
+    ],
+    "rs": [
+      "",
+      "#ffcb6b"
+    ],
+    "sh": [
+      "",
+      "#82aaff"
+    ],
+    "zsh": [
+      "",
+      "#82aaff"
+    ],
+    "yml": [
+      "",
+      "#ffa066"
+    ],
+    "yaml": [
+      "",
+      "#ffa066"
+    ],
+    "toml": [
+      "",
+      "#ffa066"
+    ],
+    "lock": [
+      "",
+      "#c0a36e"
+    ],
+    "mod": [
+      "",
+      "#c0a36e"
+    ],
+    "sum": [
+      "",
+      "#c0a36e"
+    ],
+    "svg": [
+      "",
+      "#e6c384"
+    ],
+    "png": [
+      "",
+      "#e6c384"
+    ],
+    "jpg": [
+      "",
+      "#e6c384"
+    ],
+    "gif": [
+      "",
+      "#e6c384"
+    ],
+    "pdf": [
+      "",
+      "#e6c384"
+    ],
+    "vue": [
+      "",
+      "#ffcb6b"
+    ],
+    "svelte": [
+      "",
+      "#ffcb6b"
+    ],
+    "ex": [
+      "",
+      "#ffcb6b"
+    ],
+    "exs": [
+      "",
+      "#ffcb6b"
+    ],
+    "nim": [
+      "",
+      "#ffcb6b"
+    ],
+    "nims": [
+      "",
+      "#ffcb6b"
+    ],
+    "nimble": [
+      "",
+      "#ffcb6b"
+    ],
+    "tf": [
+      "",
+      "#82aaff"
+    ],
+    "tfvars": [
+      "",
+      "#82aaff"
+    ],
+    "hcl": [
+      "",
+      "#82aaff"
+    ],
+    "txt": [
+      "",
+      "#676e95"
+    ],
+    ".gitignore": [
+      "",
+      "#c0a36e"
+    ],
+    ".gitattributes": [
+      "",
+      "#c0a36e"
+    ],
+    "makefile": [
+      "",
+      "#c0a36e"
+    ],
+    "dockerfile": [
+      "",
+      "#c0a36e"
+    ],
+    "license": [
+      "",
+      "#676e95"
+    ],
+    "taskfile.yml": [
+      "",
+      "#c0a36e"
+    ]
+  },
+  "folder": {
+    "src": [
+      "",
+      "#585d78"
+    ],
+    "app": [
+      "",
+      "#585d78"
+    ],
+    "internal": [
+      "",
+      "#585d78"
+    ],
+    "cmd": [
+      "",
+      "#585d78"
+    ],
+    "pkg": [
+      "",
+      "#585d78"
+    ],
+    "lib": [
+      "",
+      "#585d78"
+    ],
+    "frontend": [
+      "",
+      "#585d78"
+    ],
+    "components": [
+      "",
+      "#585d78"
+    ],
+    "public": [
+      "",
+      "#585d78"
+    ],
+    "docs": [
+      "",
+      "#585d78"
+    ],
+    "doc": [
+      "",
+      "#585d78"
+    ],
+    "test": [
+      "",
+      "#585d78"
+    ],
+    "tests": [
+      "",
+      "#585d78"
+    ],
+    "testdata": [
+      "",
+      "#585d78"
+    ],
+    "e2e": [
+      "",
+      "#585d78"
+    ],
+    "scripts": [
+      "",
+      "#585d78"
+    ],
+    "build": [
+      "",
+      "#585d78"
+    ],
+    "bin": [
+      "",
+      "#585d78"
+    ],
+    ".github": [
+      "",
+      "#585d78"
+    ],
+    ".git": [
+      "",
+      "#e82424"
+    ]
+  },
+  "symbol": {
+    "file": [
+      "",
+      "#676e95"
+    ],
+    "module": [
+      "",
+      "#ffcb6b"
+    ],
+    "namespace": [
+      "",
+      "#ffcb6b"
+    ],
+    "package": [
+      "",
+      "#ffcb6b"
+    ],
+    "class": [
+      "",
+      "#ffcb6b"
+    ],
+    "method": [
+      "",
+      "#82aaff"
+    ],
+    "property": [
+      "",
+      "#e6c384"
+    ],
+    "field": [
+      "",
+      "#e6c384"
+    ],
+    "constructor": [
+      "",
+      "#82aaff"
+    ],
+    "enum": [
+      "",
+      "#ffcb6b"
+    ],
+    "interface": [
+      "",
+      "#ffcb6b"
+    ],
+    "function": [
+      "",
+      "#82aaff"
+    ],
+    "variable": [
+      "",
+      "#e6c384"
+    ],
+    "constant": [
+      "",
+      "#ffa066"
+    ],
+    "string": [
+      "",
+      "#c3e88d"
+    ],
+    "number": [
+      "",
+      "#f78c6c"
+    ],
+    "boolean": [
+      "",
+      "#ffa066"
+    ],
+    "array": [
+      "",
+      "#9cabca"
+    ],
+    "object": [
+      "",
+      "#9cabca"
+    ],
+    "key": [
+      "",
+      "#9cabca"
+    ],
+    "null": [
+      "",
+      "#676e95"
+    ],
+    "enum_member": [
+      "",
+      "#ffa066"
+    ],
+    "struct": [
+      "",
+      "#ffcb6b"
+    ],
+    "event": [
+      "",
+      "#e6c384"
+    ],
+    "operator": [
+      "",
+      "#c0a36e"
+    ],
+    "type_parameter": [
+      "",
+      "#ffcb6b"
+    ]
+  }
+}

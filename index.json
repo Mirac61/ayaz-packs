@@ -512,6 +512,295 @@
         "sha256": "7f1e3bb5ab4c6890b6a15a24a60d6d108788bbca76ba72d951e7de94888acf6b",
         "size": 1241
       }
+    },
+    {
+      "id": "ayu-dark",
+      "name": "Ayu Dark Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Ayu Dark palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/ayu-dark/icons.json",
+        "sha256": "4357ee06dbb2fc88d44a40d0bfdf647c35d3fc7219cc0ba570244977653b819d",
+        "size": 5464
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/ayu-dark/preview.png",
+        "sha256": "83eb6ff0f463487e0dbbad385024033090c239181219702becfba2721d2836d7",
+        "size": 1540
+      }
+    },
+    {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Catppuccin Latte palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/catppuccin-latte/icons.json",
+        "sha256": "3e41e5a478fc4331ce3681e9f23c027637e180fbde40b58e4baed0213a201b3d",
+        "size": 5488
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/catppuccin-latte/preview.png",
+        "sha256": "025802c177009d6e480e30a833cd627ff41d6b24994c3a206f112450fe6df23b",
+        "size": 1545
+      }
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Dracula palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/dracula/icons.json",
+        "sha256": "79361eea1daec7fb45fcf7ecc4d51ec27283b97254aaa8bc2bfd238b5d07e445",
+        "size": 5461
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/dracula/preview.png",
+        "sha256": "f4d7f7866c3bb06efecaa4b26f02875bf112b7b0656f3b1f3b4a9e7c560e9c7d",
+        "size": 1552
+      }
+    },
+    {
+      "id": "everforest-dark",
+      "name": "Everforest Dark Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Everforest Dark palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/everforest-dark/icons.json",
+        "sha256": "6ef35330f92739cb6fc22365d8711ada4b2d78c2c5f22ef6699f98259ebf8f82",
+        "size": 5485
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/everforest-dark/preview.png",
+        "sha256": "6c88c01f31a43df21237baadef546e455ad9f37773e05532708147042caa8a99",
+        "size": 1542
+      }
+    },
+    {
+      "id": "everforest-light",
+      "name": "Everforest Light Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Everforest Light palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/everforest-light/icons.json",
+        "sha256": "7554ec416fd227c2e32906cc3f418de49685718dda3b1875775a7168737b13c9",
+        "size": 5488
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/everforest-light/preview.png",
+        "sha256": "2f70985bd6aa9a1948c15d96b1c61538041710078cf7c30a086ed33d31ffd669",
+        "size": 1539
+      }
+    },
+    {
+      "id": "github-dark",
+      "name": "GitHub Dark Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The GitHub Dark palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/github-dark/icons.json",
+        "sha256": "b008274183a8afd601f03ae8690d511ef0bd55fd01ee05ed9193c54eabde283c",
+        "size": 5473
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/github-dark/preview.png",
+        "sha256": "4e077a5a0c1b8fbf8e6df2f8bee1e30befc86339cba559389f443331501d9233",
+        "size": 1541
+      }
+    },
+    {
+      "id": "github-light",
+      "name": "GitHub Light Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The GitHub Light palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/github-light/icons.json",
+        "sha256": "a7f742f0badcd404eee5991e765ac7f10a2daf7b645718261bffeaa2b9b23ff3",
+        "size": 5476
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/github-light/preview.png",
+        "sha256": "0423afdeb13f31e6f929bcb366fef76afccd0a60d85cf2c94759b5622a2e1d81",
+        "size": 1616
+      }
+    },
+    {
+      "id": "gruvbox-light",
+      "name": "Gruvbox Light Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Gruvbox Light palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/gruvbox-light/icons.json",
+        "sha256": "113502a1fd244a1f452e1f9b4236be92aec6fbb7236336434bcfa2fb512af071",
+        "size": 5479
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/gruvbox-light/preview.png",
+        "sha256": "871fd78adbaeb752b4156dd376ccbe2d18daf80eaca26869bc752d600712c9c2",
+        "size": 1543
+      }
+    },
+    {
+      "id": "kanagawa-dragon",
+      "name": "Kanagawa Dragon Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Kanagawa Dragon palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/kanagawa-dragon/icons.json",
+        "sha256": "6d91aba814f78b798edb4ecae733f7c9c6d3beb213dc8e50ff6370553119d82d",
+        "size": 5485
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/kanagawa-dragon/preview.png",
+        "sha256": "419bf8caa96b18a4ddd11bfe5013f10bc4bf273917c582b315b413814712c2ea",
+        "size": 1542
+      }
+    },
+    {
+      "id": "kanagawa-lotus",
+      "name": "Kanagawa Lotus Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Kanagawa Lotus palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/kanagawa-lotus/icons.json",
+        "sha256": "719ec1fc900598a46785138d5f1b6dd804365b69861a96be0bdb1b923edcb5a1",
+        "size": 5482
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/kanagawa-lotus/preview.png",
+        "sha256": "80394f920ed04e9e502c79b870d4fe0c2a9239fc34fbacd5b9e228a1aaf2dd69",
+        "size": 1543
+      }
+    },
+    {
+      "id": "material-palenight",
+      "name": "Material Palenight Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Material Palenight palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/material-palenight/icons.json",
+        "sha256": "7db92ccefd90c4f5670d56fc995e26d910af885d53db3b21a02aa6659e4edea0",
+        "size": 5494
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/material-palenight/preview.png",
+        "sha256": "867941668589dfae3728087c61e7eb8586ed7af1a6cad805e63196189e0c105c",
+        "size": 1542
+      }
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Night Owl palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/night-owl/icons.json",
+        "sha256": "2ba9c655cdf7b375fe318e4f5680bb32538c26d0566ec469150e5a055a1831b9",
+        "size": 5467
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/night-owl/preview.png",
+        "sha256": "52ba17ce4d99e89cee3ac00e14e99598fb6b7e6c0e6f4a2eadd0cf8c43655095",
+        "size": 1540
+      }
+    },
+    {
+      "id": "one-dark",
+      "name": "One Dark Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The One Dark palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/one-dark/icons.json",
+        "sha256": "ea99c66bfcdd7e4d5310c4c1dffe9f0756f6a144d5f777917899386c0804d17c",
+        "size": 5464
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/one-dark/preview.png",
+        "sha256": "e452527675a69c36cd9b5760644c4ab70e450697c4e931e3a6cd36cf444c7b07",
+        "size": 1543
+      }
+    },
+    {
+      "id": "one-light",
+      "name": "One Light Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The One Light palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/one-light/icons.json",
+        "sha256": "c32529e5bead79402184dc6bb2ff98d393ad2109fe74a814d30854b15cf07a47",
+        "size": 5467
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/one-light/preview.png",
+        "sha256": "406904166100d8cbe0d87bb79ee2b8499d6b5a6aed3b994c5eb6da956dd764bb",
+        "size": 1617
+      }
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Rosé Pine palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/rose-pine/icons.json",
+        "sha256": "dd7b9dfb963976582b0d0badfe40355e02dffb606b0c96f4c581cde81e465002",
+        "size": 5469
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/rose-pine/preview.png",
+        "sha256": "0489616050af2e69455f0293a0487bf249e19909449b7b4e20382769a52cb650",
+        "size": 1542
+      }
+    },
+    {
+      "id": "solarized-dark",
+      "name": "Solarized Dark Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Solarized Dark palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/solarized-dark/icons.json",
+        "sha256": "50816106074ed3efde819409bb4c14efa5f0739e1f3159eb5b2189b26b026e37",
+        "size": 5482
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/solarized-dark/preview.png",
+        "sha256": "3daae2f366336167dd035bd13f8344cc8b480538990a7070c13f42f53b173e5c",
+        "size": 1537
+      }
+    },
+    {
+      "id": "solarized-light",
+      "name": "Solarized Light Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The Solarized Light palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/solarized-light/icons.json",
+        "sha256": "6597a348afbc976f29d318e1fc691864dd7a4b8396e210a29d1b2ea3264fa8cd",
+        "size": 5485
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/solarized-light/preview.png",
+        "sha256": "a60ac4db095d6fd6fd16ccfc74683c955fce7b9b90e90f97cb9cc19278f1dec8",
+        "size": 1534
+      }
     }
   ]
 }
