@@ -14,6 +14,20 @@ icons/<id>/icons.json      an icon pack
 icons/<id>/preview.png     optional
 ```
 
+## Install a pack
+
+The editor reads the packs that are installed in its config folder (`~/.config/ayaz` on Linux,
+`~/Library/Application Support/ayaz` on macOS, `%AppData%\ayaz` on Windows):
+
+```
+<config>/themes/<id>/theme.json     a theme pack
+<config>/icons/<id>/icons.json       an icon pack
+```
+
+So a pack from this repository is installed by copying its file into that folder: `themes/dracula/theme.json`
+becomes `<config>/themes/dracula/theme.json`, `icons/nord/icons.json` becomes `<config>/icons/nord/icons.json`.
+The Settings window lists what it finds there: the **Themes** page its themes, the **Icon packs** tab its icon packs.
+
 ## Add a theme pack
 
 1. Create `themes/<id>/` with a `theme.json` (see [`themes/dracula`](themes/dracula)) and, if you
