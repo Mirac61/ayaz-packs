@@ -291,5 +291,227 @@
       }
     }
   ],
-  "icons": []
+  "icons": [
+    {
+      "id": "devicons",
+      "name": "Devicons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The editor's built-in look: the devicon glyphs with their own colours",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/devicons/icons.json",
+        "sha256": "825b7db989202e5650e42c94dc983ce7f6ebccbdb894bff4ac4e8859c538976a",
+        "size": 5476
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/devicons/preview.png",
+        "sha256": "a6bc910a50eaae3905848f09ca0ddaf4606c2f3f0d0c530d7460582f0f59618e",
+        "size": 990
+      }
+    },
+    {
+      "id": "frostnacht",
+      "name": "Frostnacht Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The frostnacht palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/frostnacht/icons.json",
+        "sha256": "53f288f2bf4bf2a6027d4085a9bfbaddd5df8578644ed8a6518a666595437898",
+        "size": 5470
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/frostnacht/preview.png",
+        "sha256": "fbe013f10dd24518ae6b9d6cebdc9c5d18900b59aa07a0988adb4f870bd9c84b",
+        "size": 1542
+      }
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The graphite palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/graphite/icons.json",
+        "sha256": "107af4408e569011f5cde479f8cd128f02f3c60507ec83349e2a6baa95a5cb18",
+        "size": 5464
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/graphite/preview.png",
+        "sha256": "a20854815dbf14f8e4f298856f2af0e3fae7c7ae383af37cc010eca735c933bf",
+        "size": 1245
+      }
+    },
+    {
+      "id": "kanagawa",
+      "name": "Kanagawa Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The kanagawa palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/kanagawa/icons.json",
+        "sha256": "e155489d4122b87664832bab947917d3537cd5bcc3371c0bda40acd31f732073",
+        "size": 5464
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/kanagawa/preview.png",
+        "sha256": "0432a7f4e4ebab9bd5d58742bc9255e19828bee625f22a2de39d95f3a20ea367",
+        "size": 1540
+      }
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The tokyo-night palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/tokyo-night/icons.json",
+        "sha256": "e245d23fa27332c601d36272d5b5298a657d6fb1ff55d049ef1e38a99b6b7110",
+        "size": 5473
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/tokyo-night/preview.png",
+        "sha256": "28960aac5365ef117c38172ebdde3f0aa00122b62c60a7ffb7a041a837a14c72",
+        "size": 1250
+      }
+    },
+    {
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The catppuccin-mocha palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/catppuccin-mocha/icons.json",
+        "sha256": "a8c28abbad6e048f44728e024a3acc75c4aab6a533813a949fb898f9fc4b8ff3",
+        "size": 5488
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/catppuccin-mocha/preview.png",
+        "sha256": "232eb36d795e60488ddec2c869c75a2e44fa02653b9bd45c3f46d59831f67ef2",
+        "size": 1541
+      }
+    },
+    {
+      "id": "gruvbox-dark",
+      "name": "Gruvbox Dark Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The gruvbox-dark palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/gruvbox-dark/icons.json",
+        "sha256": "56ac4caa3c1d877ee5a017add1dc3abf946264f2b1bdda5e51e29c3fc57a4e5b",
+        "size": 5476
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/gruvbox-dark/preview.png",
+        "sha256": "cc40951c045f8086a212fdc60ab7eb0143e7537385b9d353a8fd8b9003144cd5",
+        "size": 1252
+      }
+    },
+    {
+      "id": "paper",
+      "name": "Paper Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The paper palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/paper/icons.json",
+        "sha256": "a425f861dfb1d089a44557526cbcb4eee1457294f57e232fcb587002a2f0108c",
+        "size": 5455
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/paper/preview.png",
+        "sha256": "cd91fd6d23363487a2355290c8ea1605352ba260888b297d8ae5b368d5bf14f1",
+        "size": 1539
+      }
+    },
+    {
+      "id": "iceberg",
+      "name": "Iceberg Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The iceberg palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/iceberg/icons.json",
+        "sha256": "663dc4d4b390a5f59dd7d4e6f2403aa46f324febeeb5d5732ca90b86ef3108a8",
+        "size": 5461
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/iceberg/preview.png",
+        "sha256": "e6b4775d0db69e8a16474b69af7be08d85c678e0b05521e61e80e97fc5cd8c91",
+        "size": 1249
+      }
+    },
+    {
+      "id": "nord",
+      "name": "Nord Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The nord palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/nord/icons.json",
+        "sha256": "e4f1a4ce87cf683e520558f33c1c90dd2693c1040594b6b5e59c33c79ae6aa71",
+        "size": 5452
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/nord/preview.png",
+        "sha256": "65002273a13aa06b66c8fb5c73bb11a6b79e2cad4bd9b157676193220ad12c1a",
+        "size": 1248
+      }
+    },
+    {
+      "id": "poimandres",
+      "name": "Poimandres Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The poimandres palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/poimandres/icons.json",
+        "sha256": "1df21cb8574b6cbf21fd124d9d588883bf1b2c67ea7928a961640c59fdf8ee17",
+        "size": 5470
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/poimandres/preview.png",
+        "sha256": "6fed1080ccae560a7764e0c5cdd5afc8587c147602ff1a8f2b7d52d2133c9a9c",
+        "size": 1249
+      }
+    },
+    {
+      "id": "ayaz-frost",
+      "name": "Ayaz Frost Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The ayaz-frost palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/ayaz-frost/icons.json",
+        "sha256": "70fc492f4134f1de09187a606a3594790905a377df03d46daa873b231dce5ab1",
+        "size": 5470
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/ayaz-frost/preview.png",
+        "sha256": "a9baca5515eefa031de2df88d302a6d6b105ac6a583f16454b6cd606b41a1ecf",
+        "size": 1252
+      }
+    },
+    {
+      "id": "sternklar",
+      "name": "Sternklar Icons",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "The sternklar palette on the editor's devicon glyphs",
+      "icons": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/sternklar/icons.json",
+        "sha256": "217c2cd576b296728f94cba6b69b3a487d3b4604f08841ddbf34aaffb74fb08e",
+        "size": 5467
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/icons/sternklar/preview.png",
+        "sha256": "7f1e3bb5ab4c6890b6a15a24a60d6d108788bbca76ba72d951e7de94888acf6b",
+        "size": 1241
+      }
+    }
+  ]
 }

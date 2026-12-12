@@ -25,3 +25,31 @@ projects; each `theme.json` names its `license` and `source`, and this list sums
 
 If you add a pack, copy the palette from a project whose licence allows it, state the
 licence and the source in the pack, and add the row here.
+
+## Icon packs
+
+An icon pack draws the editor's file, folder and symbol glyphs in the colours of a theme. The
+glyphs are the same in every pack: they come from
+[nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons) (MIT) and the Nerd Fonts that
+draw them ([SIL OFL 1.1](https://github.com/ryanoasis/nerd-fonts)). The colours belong to the
+palette the pack is named after.
+
+| Pack | Colours | Palette author | License | Source |
+|---|---|---|---|---|
+| `devicons` | nvim-web-devicons | nvim-tree | MIT | https://github.com/nvim-tree/nvim-web-devicons |
+| `frostnacht` | Frostnacht | Mirac61 | PolyForm Shield 1.0.0 | https://github.com/Mirac61/ayaz |
+| `graphite` | Graphite | Mirac61 | PolyForm Shield 1.0.0 | https://github.com/Mirac61/ayaz |
+| `kanagawa` | Kanagawa | rebelot | MIT | https://github.com/rebelot/kanagawa.nvim |
+| `tokyo-night` | Tokyo Night | enkia | MIT | https://github.com/enkia/tokyo-night-vscode-theme |
+| `catppuccin-mocha` | Catppuccin Mocha | Catppuccin | MIT | https://github.com/catppuccin/catppuccin |
+| `gruvbox-dark` | Gruvbox Dark | Pavel Pertsev | MIT | https://github.com/morhetz/gruvbox |
+| `paper` | Paper | Mirac61 | PolyForm Shield 1.0.0 | https://github.com/Mirac61/ayaz |
+| `iceberg` | Iceberg | Mirac61 | PolyForm Shield 1.0.0 | https://github.com/Mirac61/ayaz |
+| `nord` | Nord | Arctic Ice Studio | MIT | https://github.com/arcticicestudio/nord |
+| `poimandres` | Poimandres | Poimandres | MIT | https://github.com/poimandres/poimandres |
+| `ayaz-frost` | Ayaz Frost | Mirac61 | PolyForm Shield 1.0.0 | https://github.com/Mirac61/ayaz |
+| `sternklar` | Sternklar | Mirac61 | PolyForm Shield 1.0.0 | https://github.com/Mirac61/ayaz |
+
+If you add an icon pack, take the glyphs from nvim-web-devicons and the colours from a palette
+whose licence allows it, state the licence and the source in this list, and keep the pack to the
+keys the checker allows.
