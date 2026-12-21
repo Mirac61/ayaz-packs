@@ -1,0 +1,46 @@
+{
+  "id": "kanagawa-dragon-calm",
+  "name": "Kanagawa Dragon Calm",
+  "version": "1.0.0",
+  "author": "Mirac61",
+  "description": "Kanagawa Dragon with quiet grey operators, for long reading",
+  "extends": "graphite",
+  "license": "MIT",
+  "source": "https://github.com/rebelot/kanagawa.nvim",
+  "ui": {
+    "bg0": "#181616",
+    "bgSidebar": "#1d1c19",
+    "bgTabs": "#12120f",
+    "bg1": "#1d1c19",
+    "bg2": "#282727",
+    "hover": "#2d2c2a",
+    "overlay": "#1d1c19",
+    "accent": "#8ba4b0",
+    "fg1": "#c5c9c5",
+    "fg2": "#a6a69c",
+    "fg3": "#7a8382",
+    "fg4": "#625e5a"
+  },
+  "syntax": {
+    "fg": "#c5c9c5",
+    "comment": "#737c73",
+    "keyword": "#8992a7",
+    "fn": "#8ba4b0",
+    "string": "#8a9a7b",
+    "number": "#a292a3",
+    "type": "#8ea4a2",
+    "constant": "#b6927b",
+    "operator": "#9e9b93",
+    "punct": "#9e9b93",
+    "special": "#949fb5",
+    "field": "#c4b28a",
+    "param": "#a6a69c",
+    "error": "#e46876",
+    "cursor": "#c5c9c5"
+  },
+  "terminal": {
+    "background": "#181616",
+    "foreground": "#c5c9c5",
+    "cursor": "#c5c9c5"
+  }
+}
