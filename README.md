@@ -1,8 +1,8 @@
 # ayaz-packs
 
-Theme and icon packs for [Ayaz](https://github.com/Mirac61/ayaz). The editor reads
-[`index.json`](index.json) when the Themes or Icons page is opened; everything here is data
-(colour names and glyphs), never code.
+Theme, icon and language packs for [Ayaz](https://github.com/Mirac61/ayaz). The editor reads
+[`index.json`](index.json) when the Themes or Languages page is opened; everything here is data,
+never code. A language pack names shell commands, which the editor shows before it installs one.
 
 ## Layout
 
@@ -12,6 +12,7 @@ themes/<id>/theme.json     a theme; extends one of the editor's built-in themes
 themes/<id>/preview.png    optional, 480×300
 icons/<id>/icons.json      an icon pack
 icons/<id>/preview.png     optional
+languages/<id>/language.json  a language pack; server, formatter and install commands
 ```
 
 ## Install a pack
@@ -22,6 +23,7 @@ The editor reads the packs that are installed in its config folder (`~/.config/a
 ```
 <config>/themes/<id>/theme.json     a theme pack
 <config>/icons/<id>/icons.json       an icon pack
+<config>/languages/<id>/language.json a language pack; install it from the Languages page, which shows its commands
 ```
 
 So a pack from this repository is installed by copying its file into that folder: `themes/dracula/theme.json`
@@ -37,6 +39,14 @@ The Settings window lists what it finds there: the **Themes** page its themes, t
 3. `python3 scripts/check.py --update` fills in `size` and `sha256`, `python3 scripts/check.py`
    verifies the catalogue against the files.
 4. Open a pull request; CI runs the same check.
+
+## Add a language pack
+
+1. Create `languages/<id>/language.json` (see [`languages/python`](languages/python)). The editor
+   refuses unknown fields and invisible characters; `scripts/check.py` checks the same.
+2. Add an entry to `languages` in `index.json` with `id`, `name`, `version`, `author`,
+   `description` and the URL of `language.json` under `language`.
+3. `python3 scripts/check.py --update`, then open a pull request.
 
 ## Add an icon pack
 

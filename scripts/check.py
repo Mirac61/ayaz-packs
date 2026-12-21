@@ -18,6 +18,12 @@ ID = re.compile(r"^[a-z0-9-]{1,32}$")
 KEYS = json.loads((Path(__file__).parent / "theme-keys.json").read_text())
 THEME_FIELDS = {"id", "name", "version", "author", "description", "license", "source", "extends", "ui", "syntax", "terminal"}
 ICON_FIELDS = {"id", "name", "version", "author", "description", "file", "folder", "symbol"}
+# A language pack carries shell commands; these mirror parseLanguagePack in the editor's app/langpacks.go.
+LANGUAGE_FIELDS = {"id", "name", "version", "extensions", "languageId", "server", "debuggerInstall", "formatter", "debugger", "tests"}
+PLATFORMS = {"all", "darwin", "windows", "linux", "linux-arch", "linux-debian", "linux-fedora"}
+EXTENSION = re.compile(r"[a-z0-9_+-]{1,16}")
+DEBUGGERS = {"go", "python", "lldb", "coreclr"}
+TESTS = {"go", "js", "py"}
 
 errors = []
 
@@ -148,10 +154,88 @@ def check_icons(entry):
         fail(f"{what}: unknown field(s) {', '.join(sorted(unknown))}")
 
 
+def printable(value):
+    """No newline, control, bidi or zero-width character in any key or string: the editor shows commands verbatim."""
+    if isinstance(value, str):
+        return value.isprintable()
+    if isinstance(value, list):
+        return all(printable(v) for v in value)
+    if isinstance(value, dict):
+        return all(printable(k) and printable(v) for k, v in value.items())
+    return True
+
+
+def check_block(block, fields, what):
+    """A server or formatter object, or an install map: only known keys, no empty values."""
+    if not isinstance(block, dict) or not block:
+        fail(f"{what} must be a non-empty object")
+        return
+    for key, value in block.items():
+        if key not in fields:
+            fail(f'{what}: unknown field "{key}"')
+        elif key == "install":
+            check_block(value, PLATFORMS, f"{what}.install")
+        elif not isinstance(value, str) or not value.strip():
+            fail(f"{what}.{key} must be a non-empty string")
+
+
+def check_language(entry):
+    eid = check_meta(entry, "languages")
+    if eid is None:
+        return
+    what = f"languages/{eid}"
+    path = check_file(entry, "language", what)
+    if path is None:
+        if "language" not in entry:
+            fail(f"{what}: language is missing")
+        return
+    spec = json.loads(path.read_text())
+    if not isinstance(spec, dict):
+        fail(f"{what}: language.json must be an object")
+        return
+    if not printable(spec):
+        fail(f"{what}: control or invisible character in a value")
+    for key in ("id", "version", "name"):
+        if spec.get(key) != entry.get(key):
+            fail(f'{what}: "{key}" in language.json and in index.json must match')
+    unknown = set(spec) - LANGUAGE_FIELDS
+    if unknown:
+        fail(f"{what}: unknown field(s) {', '.join(sorted(unknown))}")
+    for key, limit in (("name", 64), ("version", 32)):
+        if isinstance(spec.get(key), str) and len(spec[key].encode()) > limit:
+            fail(f"{what}: {key} is longer than {limit} bytes")
+    if "languageId" in spec and (not isinstance(spec["languageId"], str) or not spec["languageId"]):
+        fail(f"{what}: languageId must be a non-empty string")
+    extensions = spec.get("extensions")
+    if not isinstance(extensions, list) or not extensions or not all(
+        isinstance(e, str) and EXTENSION.fullmatch(e) for e in extensions
+    ):
+        fail(f"{what}: extensions must be a list of lower case endings without the dot")
+    if isinstance(extensions, list) and len(extensions) > 16:
+        fail(f"{what}: more than 16 extensions")
+    server_name = spec.get("server", {}).get("name") if isinstance(spec.get("server"), dict) else None
+    if isinstance(server_name, str) and len(server_name.encode()) > 64:
+        fail(f"{what}: server.name is longer than 64 bytes")
+    if "server" in spec:
+        check_block(spec["server"], {"name", "command", "install"}, f"{what}.server")
+        server = spec["server"] if isinstance(spec["server"], dict) else {}
+        if not server.get("name") or not server.get("command") or not spec.get("languageId"):
+            fail(f"{what}: a server needs name, command and languageId")
+    if "formatter" in spec:
+        check_block(spec["formatter"], {"command", "install"}, f"{what}.formatter")
+        if not isinstance(spec["formatter"], dict) or not spec["formatter"].get("command"):
+            fail(f"{what}: a formatter needs a command")
+    if "debuggerInstall" in spec:
+        check_block(spec["debuggerInstall"], PLATFORMS, f"{what}.debuggerInstall")
+    for key, known in (("debugger", DEBUGGERS), ("tests", TESTS)):
+        if key in spec and spec[key] not in known:
+            fail(f'{what}: "{key}" must be one of {", ".join(sorted(known))}')
+
+
 def update(index):
     """Fill in size and sha256 from the files, so a new pack only needs its JSON."""
-    for entry in index.get("themes", []) + index.get("icons", []):
-        for key in ("theme", "icons", "preview"):
+    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []):
+        for key in ("theme", "icons", "language", "preview"):
             meta = entry.get(key)
             if not isinstance(meta, dict) or not isinstance(meta.get("url"), str):
                 continue
@@ -176,6 +260,8 @@ def main():
         check_theme(entry)
     for entry in index.get("icons", []):
         check_icons(entry)
+    for entry in index.get("languages", []):
+        check_language(entry)
     if errors:
         print(f"{len(errors)} problem(s):")
         for e in errors:
@@ -183,7 +269,8 @@ def main():
         return 1
     themes = len(index.get("themes", []))
     icons = len(index.get("icons", []))
-    print(f"ok: {themes} theme(s), {icons} icon pack(s)")
+    languages = len(index.get("languages", []))
+    print(f"ok: {themes} theme(s), {icons} icon pack(s), {languages} language pack(s)")
     return 0
 
 
