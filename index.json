@@ -880,6 +880,66 @@
         "size": 706,
         "sha256": "378d232dc795b2853313f1852c9f19df6967e867d7ec16e3de2819472fa979a0"
       }
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "vue-language-server",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/vue/language.json",
+        "size": 265,
+        "sha256": "a50f0a4032e57de4c6f3e1fe3dd5bdb1d7641b1b4061fafb9a2d463961a2d240"
+      }
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "svelteserver",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/svelte/language.json",
+        "size": 275,
+        "sha256": "23606ca4abfd30f9996618eef0860714c8ca2b76dfab72ef8ae16a8e3e3427db"
+      }
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "elixir-ls",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/elixir/language.json",
+        "size": 765,
+        "sha256": "81632e83cb302d6be14f7ff5a9e5f20c07867134f04da9fe1d92f78eac64a0da"
+      }
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "nimlangserver",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/nim/language.json",
+        "size": 276,
+        "sha256": "cfe20d699349240e6813416b43141183c11939dd571db5703ee3fe40baa39fd5"
+      }
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "terraform-ls",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/terraform/language.json",
+        "size": 671,
+        "sha256": "d87d084f323ce24a1620d74f6e8db8f044aa4e63a9e9c4d06b28ad336bb1dbfd"
+      }
     }
   ],
   "plugins": [
