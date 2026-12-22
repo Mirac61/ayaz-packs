@@ -940,6 +940,42 @@
         "size": 671,
         "sha256": "d87d084f323ce24a1620d74f6e8db8f044aa4e63a9e9c4d06b28ad336bb1dbfd"
       }
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "lua-language-server and stylua",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/lua/language.json",
+        "size": 889,
+        "sha256": "7973d3771ac46159d8be86b1b40a9a389c32d60a6f57647a3000a18c7f386be1"
+      }
+    },
+    {
+      "id": "typst",
+      "name": "Typst",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "tinymist",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/typst/language.json",
+        "size": 531,
+        "sha256": "923745f84b0a55f88b421cc02998dadd378c04a23e865ef1a722c2707e72d06f"
+      }
+    },
+    {
+      "id": "latex",
+      "name": "LaTeX",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "texlab",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/latex/language.json",
+        "size": 518,
+        "sha256": "b9f8fd1b449d29e9319175b922e1505bc0a9498747c0850f72774332b96cebab"
+      }
     }
   ],
   "plugins": [
