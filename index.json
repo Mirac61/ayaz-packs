@@ -819,5 +819,19 @@
         "size": 1534
       }
     }
+  ],
+  "languages": [
+    {
+      "id": "python",
+      "name": "Python",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "pyright, ruff, debugpy and test markers",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/python/language.json",
+        "sha256": "eafd3aac30934ac531f064abf08113fdbdfe628f38f0c14d0bb3668f5ee4de24",
+        "size": 622
+      }
+    }
   ]
 }
