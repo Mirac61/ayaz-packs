@@ -833,5 +833,31 @@
         "size": 622
       }
     }
+  ],
+  "plugins": [
+    {
+      "id": "sortlines",
+      "name": "Sort lines",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Sorts the selected lines",
+      "plugin": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/sortlines/sortlines.wasm",
+        "size": 2127345,
+        "sha256": "68d2043e6aa070f4d9270f942dc20675b187ed18218726394d3d0b66e1420db0"
+      }
+    },
+    {
+      "id": "wordcount",
+      "name": "Word count",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Counts the words of the selection or file",
+      "plugin": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/wordcount/wordcount.wasm",
+        "size": 2467759,
+        "sha256": "72277ff4db3faec06f6604fbc9afb9664fdc48b39414c4e398b7f6c1a9629b4c"
+      }
+    }
   ]
 }

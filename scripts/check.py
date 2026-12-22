@@ -24,6 +24,9 @@ PLATFORMS = {"all", "darwin", "windows", "linux", "linux-arch", "linux-debian", 
 EXTENSION = re.compile(r"[a-z0-9_+-]{1,16}")
 DEBUGGERS = {"go", "python", "lldb", "coreclr"}
 TESTS = {"go", "js", "py"}
+# A plugin's id is its file name and command; the editor refuses a leading "-" and more than 4 MB.
+PLUGIN_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,31}$")
+MAX_DOWNLOAD = 4 << 20
 
 errors = []
 
@@ -232,10 +235,31 @@ def check_language(entry):
             fail(f'{what}: "{key}" must be one of {", ".join(sorted(known))}')
 
 
+def check_plugin(entry):
+    eid = check_meta(entry, "plugins")
+    if eid is None:
+        return
+    what = f"plugins/{eid}"
+    if not PLUGIN_ID.match(eid):
+        fail(f'{what}: a plugin id must not start with "-"')
+    path = check_file(entry, "plugin", what)
+    if path is None:
+        if "plugin" not in entry:
+            fail(f"{what}: plugin is missing")
+        return
+    if path != ROOT / "plugins" / eid / f"{eid}.wasm":
+        fail(f"{what}: the file must be plugins/{eid}/{eid}.wasm")
+    data = path.read_bytes()
+    if not data.startswith(b"\0asm"):
+        fail(f"{what}: not a WebAssembly file")
+    if len(data) > MAX_DOWNLOAD:
+        fail(f"{what}: larger than 4 MB")
+
+
 def update(index):
     """Fill in size and sha256 from the files, so a new pack only needs its JSON."""
-    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []):
-        for key in ("theme", "icons", "language", "preview"):
+    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []):
+        for key in ("theme", "icons", "language", "plugin", "preview"):
             meta = entry.get(key)
             if not isinstance(meta, dict) or not isinstance(meta.get("url"), str):
                 continue
@@ -262,6 +286,8 @@ def main():
         check_icons(entry)
     for entry in index.get("languages", []):
         check_language(entry)
+    for entry in index.get("plugins", []):
+        check_plugin(entry)
     if errors:
         print(f"{len(errors)} problem(s):")
         for e in errors:
@@ -270,7 +296,8 @@ def main():
     themes = len(index.get("themes", []))
     icons = len(index.get("icons", []))
     languages = len(index.get("languages", []))
-    print(f"ok: {themes} theme(s), {icons} icon pack(s), {languages} language pack(s)")
+    plugins = len(index.get("plugins", []))
+    print(f"ok: {themes} theme(s), {icons} icon pack(s), {languages} language pack(s), {plugins} plugin(s)")
     return 0
 
 
