@@ -1,8 +1,10 @@
 # ayaz-packs
 
-Theme, icon and language packs for [Ayaz](https://github.com/Mirac61/ayaz). The editor reads
-[`index.json`](index.json) when the Themes or Languages page is opened; everything here is data,
-never code. A language pack names shell commands, which the editor shows before it installs one.
+Theme, icon and language packs and plugins for [Ayaz](https://github.com/Mirac61/ayaz). The editor
+reads [`index.json`](index.json) when the Themes, Languages or Plugins page is opened. Themes and
+icons are data. A language pack names shell commands, which the editor shows before it installs one.
+A plugin is a WebAssembly program: it gets the selection or file and can replace it, and has no files
+and no network.
 
 ## Layout
 
@@ -13,6 +15,7 @@ themes/<id>/preview.png    optional, 480×300
 icons/<id>/icons.json      an icon pack
 icons/<id>/preview.png     optional
 languages/<id>/language.json  a language pack; server, formatter and install commands
+plugins/<id>/<id>.wasm     a plugin, at most 4 MB
 ```
 
 ## Install a pack
@@ -71,3 +74,19 @@ The Settings window lists what it finds there: the **Themes** page its themes, t
 `scripts/theme-keys.json` mirrors the colour names and built-in themes of the editor and has
 to follow when the editor adds one. `python3 scripts/make-preview.py themes/<id>` draws a
 preview from the theme's own colours.
+
+## Add a plugin
+
+A plugin's source lives in the Ayaz repository under
+[`examples/plugins/<id>`](https://github.com/Mirac61/ayaz/tree/main/examples/plugins). Only the built
+file is kept here. From the Ayaz repository, with this one next to it (the shipped files were built
+with Go 1.27.4):
+
+```sh
+GOOS=wasip1 GOARCH=wasm go build -trimpath -ldflags="-s -w -buildid=" \
+  -o ../ayaz-packs/plugins/<id>/<id>.wasm ./examples/plugins/<id>
+```
+
+Then add the entry to the `plugins` list of `index.json` (`id`, `name`, `version`, `author`,
+`description`, `plugin.url`) and run `scripts/check.py` as above. The `.wasm` files contain the Go
+runtime; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
