@@ -1,7 +1,7 @@
 {
   "id": "kanagawa-dragon",
   "name": "Kanagawa Dragon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Mirac61",
   "description": "Kanagawa's darker variant, after Hokusai's ink",
   "extends": "graphite",
@@ -22,12 +22,21 @@
     "fg4": "#625e5a"
   },
   "syntax": {
-    "keyword": "#a292a3",
-    "string": "#87a987",
-    "comment": "#625e5a",
+    "fg": "#c5c9c5",
+    "comment": "#737c73",
+    "keyword": "#8992a7",
     "fn": "#8ba4b0",
-    "number": "#b98d7b",
-    "type": "#c4b28a"
+    "string": "#8a9a7b",
+    "number": "#a292a3",
+    "type": "#8ea4a2",
+    "constant": "#b6927b",
+    "operator": "#c4746e",
+    "punct": "#9e9b93",
+    "special": "#949fb5",
+    "field": "#c4b28a",
+    "param": "#a6a69c",
+    "error": "#e46876",
+    "cursor": "#c5c9c5"
   },
   "terminal": {
     "background": "#181616",

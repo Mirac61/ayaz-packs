@@ -26,6 +26,7 @@ carry these credits or notices with it. Attribution is complete only together wi
 | `gruvbox-light` | Gruvbox Light | Pavel Pertsev | MIT | https://github.com/morhetz/gruvbox |
 | `kanagawa-lotus` | Kanagawa Lotus | rebelot | MIT | https://github.com/rebelot/kanagawa.nvim |
 | `kanagawa-dragon` | Kanagawa Dragon | rebelot | MIT | https://github.com/rebelot/kanagawa.nvim |
+| `kanagawa-dragon-calm` | Kanagawa Dragon Calm | rebelot (grey operators by Mirac61) | MIT | https://github.com/rebelot/kanagawa.nvim |
 | `material-palenight` | Material Palenight | Mattia Astorino | Apache-2.0 | https://github.com/vira-soft/vira-assets/commit/64acc5838d47f31d15317b9852f3c7db316e09c3 |
 | `night-owl` | Night Owl | Sarah Drasner | MIT | https://github.com/sdras/night-owl-vscode-theme |
 | `one-dark` | One Dark | Atom | MIT | https://github.com/atom/one-dark-syntax |

@@ -140,18 +140,35 @@
     {
       "id": "kanagawa-dragon",
       "name": "Kanagawa Dragon",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Mirac61",
       "description": "Kanagawa's darker variant, after Hokusai's ink",
       "theme": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-dragon/theme.json",
-        "sha256": "7925159d5f0064da4fda34b8d64c53c53f1fee428f052319076d1f40c614572f",
-        "size": 835
+        "sha256": "66ed8205a6179536b0be243a66ce1acb5db2818997095cafddcd85d0cb5a2dd9",
+        "size": 1057
       },
       "preview": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-dragon/preview.png",
-        "sha256": "f77d76ec026c188586c654dda653fd8eb0ffd4394725ae177b3c578e628cbfe0",
-        "size": 1506
+        "sha256": "9e16e3fe6e0085a7c6bb923b912d3dea6d837dab4f6acb7323bc698afb39bb47",
+        "size": 1505
+      }
+    },
+    {
+      "id": "kanagawa-dragon-calm",
+      "name": "Kanagawa Dragon Calm",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Kanagawa Dragon with quiet grey operators, for long reading",
+      "theme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-dragon-calm/theme.json",
+        "sha256": "6f68bcd3324356f6cfe4fc00ca695f44b83313d148753bca3e06dd245005d7cf",
+        "size": 1080
+      },
+      "preview": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/themes/kanagawa-dragon-calm/preview.png",
+        "sha256": "9e16e3fe6e0085a7c6bb923b912d3dea6d837dab4f6acb7323bc698afb39bb47",
+        "size": 1505
       }
     },
     {
