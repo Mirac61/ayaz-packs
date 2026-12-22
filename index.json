@@ -856,6 +856,30 @@
         "size": 1285,
         "sha256": "edbbd1500fcb7c152ee0261de866e39d414bb1b2da5e449f1cf3279c4af8ebe6"
       }
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "jdtls",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/java/language.json",
+        "size": 528,
+        "sha256": "fb6ba74b1fc7d9f58fa4f3fb52f2a40e68ffb76985284f511c0d05625db4312b"
+      }
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Roslyn language server and netcoredbg",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/csharp/language.json",
+        "size": 706,
+        "sha256": "378d232dc795b2853313f1852c9f19df6967e867d7ec16e3de2819472fa979a0"
+      }
     }
   ],
   "plugins": [
