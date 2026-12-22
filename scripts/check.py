@@ -19,7 +19,7 @@ KEYS = json.loads((Path(__file__).parent / "theme-keys.json").read_text())
 THEME_FIELDS = {"id", "name", "version", "author", "description", "license", "source", "extends", "ui", "syntax", "terminal"}
 ICON_FIELDS = {"id", "name", "version", "author", "description", "file", "folder", "symbol"}
 # A language pack carries shell commands; these mirror parseLanguagePack in the editor's app/langpacks.go.
-LANGUAGE_FIELDS = {"id", "name", "version", "extensions", "languageId", "server", "debuggerInstall", "formatter", "debugger", "tests"}
+LANGUAGE_FIELDS = {"id", "name", "version", "extensions", "languageId", "languageIds", "server", "debuggerInstall", "formatter", "debugger", "tests"}
 PLATFORMS = {"all", "darwin", "windows", "linux", "linux-arch", "linux-debian", "linux-fedora"}
 EXTENSION = re.compile(r"[a-z0-9_+-]{1,16}")
 DEBUGGERS = {"go", "python", "lldb", "coreclr"}
@@ -216,6 +216,13 @@ def check_language(entry):
         fail(f"{what}: extensions must be a list of lower case endings without the dot")
     if isinstance(extensions, list) and len(extensions) > 16:
         fail(f"{what}: more than 16 extensions")
+    ids = spec.get("languageIds")
+    if "languageIds" in spec and (
+        not isinstance(ids, dict)
+        or not ids
+        or not all(k in (extensions or []) and isinstance(v, str) and v.strip() for k, v in ids.items())
+    ):
+        fail(f"{what}: languageIds names one id per extension of the pack")
     server_name = spec.get("server", {}).get("name") if isinstance(spec.get("server"), dict) else None
     if isinstance(server_name, str) and len(server_name.encode()) > 64:
         fail(f"{what}: server.name is longer than 64 bytes")

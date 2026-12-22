@@ -832,6 +832,30 @@
         "sha256": "eafd3aac30934ac531f064abf08113fdbdfe628f38f0c14d0bb3668f5ee4de24",
         "size": 622
       }
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "rust-analyzer and lldb",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/rust/language.json",
+        "size": 607,
+        "sha256": "793f6893d1a58bad28e0d94b1272007d26bd158ec5aef8df45b7cade619f5f47"
+      }
+    },
+    {
+      "id": "cpp",
+      "name": "C/C++",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "clangd, clang-format and lldb",
+      "language": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/languages/cpp/language.json",
+        "size": 1285,
+        "sha256": "edbbd1500fcb7c152ee0261de866e39d414bb1b2da5e449f1cf3279c4af8ebe6"
+      }
     }
   ],
   "plugins": [
