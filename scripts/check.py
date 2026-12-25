@@ -338,6 +338,8 @@ def check_ui(entry):
         fail(f"{what}: unknown field(s) {', '.join(sorted(set(spec) - UI_FIELDS))}")
     if len(str(spec.get("name")).encode()) > 60:
         fail(f"{what}: name is longer than 60 bytes")
+    if len(str(spec.get("version")).encode()) > 32:
+        fail(f"{what}: version is longer than 32 bytes")
     permissions = spec.get("permissions", [])
     if not isinstance(permissions, list) or any(p not in UI_PERMISSIONS for p in permissions):
         fail(f"{what}: permissions may only be {', '.join(sorted(UI_PERMISSIONS))}")

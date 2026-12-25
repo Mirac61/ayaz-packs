@@ -4,7 +4,8 @@ Theme, icon and language packs and plugins for [Ayaz](https://github.com/Mirac61
 reads [`index.json`](index.json) when the Themes, Languages or Plugins page is opened. Themes and
 icons are data. A language pack names shell commands, which the editor shows before it installs one.
 A plugin is a WebAssembly program: it gets the selection or file and can replace it, and has no files
-and no network. A UI plugin is JavaScript in a sandbox and asks before it first runs.
+and no network. A UI plugin is JavaScript in a sandbox and asks before it first runs; the sandbox
+has one known gap, see [`PLUGINS.md`](PLUGINS.md).
 
 ## Layout
 

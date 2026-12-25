@@ -6,7 +6,7 @@ There are two kinds. Pick the smallest one that does the job.
 |---|---|---|
 | For | transforming the selection or file | own panel, status line item, commands, app CSS |
 | Written in | Go (standard library only) | plain JavaScript and CSS |
-| Can reach | what it is given; no network | what `ayaz.*` offers; no network |
+| Can reach | what it is given; no network | what `ayaz.*` offers; no network except the gap below |
 | Folder | `plugins/<id>/` | `ui/<id>/` |
 
 An `id` is 1-32 lowercase letters, digits or `-`, not starting with `-`, and equals the folder name.
@@ -44,7 +44,11 @@ Copy [`ui/word-count`](ui/word-count); it is complete.
 | `await ayaz.read()` | `{ path, text, selection }` of the open file, or `null` | `editor:read` |
 | `await ayaz.replaceSelection(text)` | | `editor:write` |
 
-A call without its right rejects. There is no network, no other file, no access to the app.
+A call without its right rejects. There is no other file and no access to the app.
+
+The sandbox blocks requests, images, navigation and popups. It cannot fully block **WebRTC** or DNS
+prefetch: a deliberately malicious script could use them to send out what it was allowed to read.
+That is why every listed plugin is reviewed, and why `editor:read` needs a reason.
 Build the panel with `textContent`, never `innerHTML` with text from a file.
 
 ### The style sheet
@@ -54,7 +58,8 @@ no `url()`, `@import`, `src()`, `image()` or backslashes.
 
 ### Try it
 
-Copy the folder to `<config>/ui/<id>/`, run **Plugins: Manage UI plugins** and allow it.
+Copy the folder to `<config>/ui/<id>/`, run **Plugins: Manage UI plugins** and allow it. A listed plugin is installed with
+**Plugins: Install a UI plugin**.
 `<config>` is `~/.config/ayaz` (Linux), `~/Library/Application Support/ayaz` (macOS),
 `%AppData%\ayaz` (Windows). After every change, update the hashes; Ayaz asks again.
 
