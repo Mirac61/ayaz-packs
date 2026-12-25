@@ -987,8 +987,8 @@
       "description": "Sorts the selected lines",
       "plugin": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/sortlines/sortlines.wasm",
-        "size": 2127345,
-        "sha256": "68d2043e6aa070f4d9270f942dc20675b187ed18218726394d3d0b66e1420db0"
+        "size": 2127553,
+        "sha256": "a9ad02937d00ee47e4c4e6c4c3a9b37f7983d6727281fe6670b36dcef7d58a20"
       }
     },
     {
@@ -999,8 +999,22 @@
       "description": "Counts the words of the selection or file",
       "plugin": {
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/wordcount/wordcount.wasm",
-        "size": 2467759,
-        "sha256": "72277ff4db3faec06f6604fbc9afb9664fdc48b39414c4e398b7f6c1a9629b4c"
+        "size": 2467981,
+        "sha256": "5c7e561c111e4f422f7a716d8fa99a4fa0073606ef07348b03f65640d47afeb9"
+      }
+    }
+  ],
+  "ui": [
+    {
+      "id": "word-count",
+      "name": "Word count",
+      "version": "1.0.0",
+      "author": "Mirac61",
+      "description": "Counts the words of the selection or the open file.",
+      "manifest": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/ui/word-count/plugin.json",
+        "size": 277,
+        "sha256": "4eef0a50f421e6b6b688398253f4e85661e7ec3e514ac1af64fc2c58fb34e3e3"
       }
     }
   ]

@@ -3,12 +3,20 @@
 
     python3 scripts/check.py            verify
     python3 scripts/check.py --update   fill in size and sha256 from the files, then verify
+    python3 scripts/check.py --root DIR check another checkout with these rules (CI does this for pull requests)
+
+It only reads: nothing from the checked tree is run. Plugin sources are compiled (which runs none of their code) to
+prove that each .wasm is exactly what the visible source builds.
 """
 
 import hashlib
 import json
+import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +35,20 @@ TESTS = {"go", "js", "py"}
 # A plugin's id is its file name and command; the editor refuses a leading "-" and more than 4 MB.
 PLUGIN_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,31}$")
 MAX_DOWNLOAD = 4 << 20
+# UI plugins; these mirror internal/uiplugins in the editor.
+UI_FILES = {"main.js", "style.css"}
+UI_PERMISSIONS = {"editor:read", "editor:write"}
+UI_FIELDS = {"id", "name", "version", "description", "permissions", "files"}
+CSS_LOADS = re.compile(r"@import|url\s*\(|src\s*\(|image(-set)?\s*\(|\\", re.I)
+# Not the security boundary (the editor's sandbox is): a plugin that even tries these is not listed.
+JS_BANNED = re.compile(
+    r"\b(fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon|RTCPeerConnection|webkitRTCPeerConnection|WebTransport"
+    r"|eval|Function|importScripts|postMessage|createElement\(\s*['\"](iframe|script|link|meta))\b"
+    r"|\bimport\s*\("
+    r"|(?<![.\w-])(parent|top|opener|location)\s*[.\[=]|\b(window|self|globalThis)\.(parent|top|opener|location|open)\b"
+)
+MAX_UI_FILE = 256 << 10
+MAX_LINE = 400
 
 errors = []
 
@@ -257,16 +279,101 @@ def check_plugin(entry):
     if path != ROOT / "plugins" / eid / f"{eid}.wasm":
         fail(f"{what}: the file must be plugins/{eid}/{eid}.wasm")
     data = path.read_bytes()
+    check_source(path, data, what)
     if not data.startswith(b"\0asm"):
         fail(f"{what}: not a WebAssembly file")
     if len(data) > MAX_DOWNLOAD:
         fail(f"{what}: larger than 4 MB")
 
 
+def check_source(path, data, what):
+    """The .wasm has to be what the .go files beside it build, so there is nothing in it nobody could read."""
+    sources = sorted(path.parent.glob("*.go"))
+    if not sources:
+        fail(f"{what}: no Go source beside the .wasm")
+        return
+    with tempfile.TemporaryDirectory() as tmp:
+        for source in sources:
+            shutil.copyfile(source, Path(tmp) / source.name)
+        # our own go.mod: standard library only, no downloads, no other toolchain
+        (Path(tmp) / "go.mod").write_text("module wasmplugin\n\ngo 1.24\n")
+        env = os.environ | {"GOOS": "wasip1", "GOARCH": "wasm", "CGO_ENABLED": "0", "GOTOOLCHAIN": "local",
+                            "GOPROXY": "off", "GOWORK": "off", "GOFLAGS": ""}
+        run = subprocess.run(
+            ["go", "build", "-trimpath", "-buildvcs=false", "-ldflags=-s -w -buildid=", "-o", "out.wasm", "."],
+            cwd=tmp, env=env, capture_output=True, text=True,
+        )
+        if run.returncode != 0:
+            fail(f"{what}: the source does not build: {run.stderr.strip()[:500]}")
+        elif (Path(tmp) / "out.wasm").read_bytes() != data:
+            fail(f"{what}: the .wasm is not what the source builds (see PLUGINS.md for the exact command)")
+
+
+def check_ui(entry):
+    eid = check_meta(entry, "ui")
+    if eid is None:
+        return
+    what = f"ui/{eid}"
+    if not PLUGIN_ID.match(eid):
+        fail(f'{what}: a plugin id must not start with "-"')
+    path = check_file(entry, "manifest", what)
+    if path is None:
+        if "manifest" not in entry:
+            fail(f"{what}: manifest is missing")
+        return
+    folder = ROOT / "ui" / eid
+    if path != folder / "plugin.json":
+        fail(f"{what}: the manifest must be ui/{eid}/plugin.json")
+        return
+    if path.stat().st_size > 16 << 10:
+        fail(f"{what}: plugin.json is larger than 16 KB")
+    spec = json.loads(path.read_text())
+    if not isinstance(spec, dict) or not printable(spec):
+        fail(f"{what}: plugin.json must be an object without control or invisible characters")
+        return
+    for key in ("id", "name", "version"):
+        if spec.get(key) != entry.get(key):
+            fail(f'{what}: "{key}" in plugin.json and in index.json must match')
+    if set(spec) - UI_FIELDS:
+        fail(f"{what}: unknown field(s) {', '.join(sorted(set(spec) - UI_FIELDS))}")
+    if len(str(spec.get("name")).encode()) > 60:
+        fail(f"{what}: name is longer than 60 bytes")
+    permissions = spec.get("permissions", [])
+    if not isinstance(permissions, list) or any(p not in UI_PERMISSIONS for p in permissions):
+        fail(f"{what}: permissions may only be {', '.join(sorted(UI_PERMISSIONS))}")
+    files = spec.get("files")
+    if not isinstance(files, dict) or not files or set(files) - UI_FILES:
+        fail(f"{what}: files must name main.js and/or style.css")
+        return
+    extra = {p.name for p in folder.iterdir()} - set(files) - {"plugin.json", "README.md"}
+    if extra:
+        fail(f"{what}: unlisted file(s) {', '.join(sorted(extra))}")
+    for name, sha in files.items():
+        file = folder / name
+        if not file.is_file():
+            fail(f"{what}: {name} is missing")
+            continue
+        data = file.read_bytes()
+        if hashlib.sha256(data).hexdigest() != sha:
+            fail(f"{what}: sha256 of {name} does not match plugin.json")
+        if len(data) > MAX_UI_FILE:
+            fail(f"{what}: {name} is larger than 256 KB")
+        text = data.decode("utf-8", errors="replace")
+        if any(not (c.isprintable() or c in "\n\t") for c in text):
+            fail(f"{what}: {name} has control or invisible characters")
+        if any(len(line) > MAX_LINE for line in text.split("\n")):
+            fail(f"{what}: {name} has a line over {MAX_LINE} characters; ship readable source, not a minified build")
+        if name == "style.css" and CSS_LOADS.search(text):
+            fail(f"{what}: style.css may not use @import, url(), src(), image() or backslashes")
+        if name == "main.js":
+            for word in sorted({m.group(0) for m in JS_BANNED.finditer(text)}):
+                fail(f"{what}: main.js uses {word!r}, which listed plugins may not")
+
+
 def update(index):
     """Fill in size and sha256 from the files, so a new pack only needs its JSON."""
-    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []):
-        for key in ("theme", "icons", "language", "plugin", "preview"):
+    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []) + index.get("ui", []):
+        for key in ("theme", "icons", "language", "plugin", "manifest", "preview"):
             meta = entry.get(key)
             if not isinstance(meta, dict) or not isinstance(meta.get("url"), str):
                 continue
@@ -280,8 +387,14 @@ def update(index):
 
 
 def main():
+    global ROOT
+    if "--root" in sys.argv[1:]:
+        ROOT = Path(sys.argv[sys.argv.index("--root") + 1]).resolve()
     update_mode = "--update" in sys.argv[1:]
     index = json.loads((ROOT / "index.json").read_text())
+    for path in ROOT.rglob("*"):
+        if path.is_symlink():
+            fail(f"{path.relative_to(ROOT)}: symbolic links are not allowed")
     if update_mode:
         update(index)
         index = json.loads((ROOT / "index.json").read_text())
@@ -295,6 +408,8 @@ def main():
         check_language(entry)
     for entry in index.get("plugins", []):
         check_plugin(entry)
+    for entry in index.get("ui", []):
+        check_ui(entry)
     if errors:
         print(f"{len(errors)} problem(s):")
         for e in errors:
@@ -304,7 +419,7 @@ def main():
     icons = len(index.get("icons", []))
     languages = len(index.get("languages", []))
     plugins = len(index.get("plugins", []))
-    print(f"ok: {themes} theme(s), {icons} icon pack(s), {languages} language pack(s), {plugins} plugin(s)")
+    print(f"ok: {themes} theme(s), {icons} icon pack(s), {languages} language pack(s), {plugins} plugin(s), {len(index.get('ui', []))} UI plugin(s)")
     return 0
 
 
