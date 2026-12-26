@@ -278,6 +278,9 @@ def check_plugin(entry):
         return
     if path != ROOT / "plugins" / eid / f"{eid}.wasm":
         fail(f"{what}: the file must be plugins/{eid}/{eid}.wasm")
+    readme = check_file(entry, "readme", what)
+    if readme is not None and readme != ROOT / "plugins" / eid / "README.md":
+        fail(f"{what}: the readme must be plugins/{eid}/README.md")
     data = path.read_bytes()
     check_source(path, data, what)
     if not data.startswith(b"\0asm"):
@@ -374,8 +377,13 @@ def check_ui(entry):
 
 def update(index):
     """Fill in size and sha256 from the files, so a new pack only needs its JSON."""
+<<<<<<< HEAD
     for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []) + index.get("ui", []):
         for key in ("theme", "icons", "language", "plugin", "manifest", "preview"):
+=======
+    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []):
+        for key in ("theme", "icons", "language", "plugin", "preview", "readme"):
+>>>>>>> origin/main
             meta = entry.get(key)
             if not isinstance(meta, dict) or not isinstance(meta.get("url"), str):
                 continue
