@@ -989,6 +989,11 @@
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/sortlines/sortlines.wasm",
         "size": 2127345,
         "sha256": "68d2043e6aa070f4d9270f942dc20675b187ed18218726394d3d0b66e1420db0"
+      },
+      "readme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/sortlines/README.md",
+        "size": 339,
+        "sha256": "53a9e4d5b1825bd19ad079fa354e489cfee951d83ab424763aba8f22fe3152b8"
       }
     },
     {
@@ -1001,6 +1006,11 @@
         "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/wordcount/wordcount.wasm",
         "size": 2467759,
         "sha256": "72277ff4db3faec06f6604fbc9afb9664fdc48b39414c4e398b7f6c1a9629b4c"
+      },
+      "readme": {
+        "url": "https://raw.githubusercontent.com/Mirac61/ayaz-packs/main/plugins/wordcount/README.md",
+        "size": 336,
+        "sha256": "84b96e7a6bf63bcfb818e973e0c95b6f9740e2059afc55ae5403d9d3e6a70d9e"
       }
     }
   ]

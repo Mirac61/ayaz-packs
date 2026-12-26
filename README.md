@@ -16,6 +16,7 @@ icons/<id>/icons.json      an icon pack
 icons/<id>/preview.png     optional
 languages/<id>/language.json  a language pack; server, formatter and install commands
 plugins/<id>/<id>.wasm     a plugin, at most 4 MB
+plugins/<id>/README.md     optional, shown when the plugin is opened in the marketplace
 ```
 
 ## Install a pack
@@ -88,5 +89,5 @@ GOOS=wasip1 GOARCH=wasm go build -trimpath -ldflags="-s -w -buildid=" \
 ```
 
 Then add the entry to the `plugins` list of `index.json` (`id`, `name`, `version`, `author`,
-`description`, `plugin.url`) and run `scripts/check.py` as above. The `.wasm` files contain the Go
+`description`, `plugin.url`, and `readme.url` if there is a `README.md`) and run `scripts/check.py` as above. The `.wasm` files contain the Go
 runtime; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
