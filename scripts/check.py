@@ -377,13 +377,8 @@ def check_ui(entry):
 
 def update(index):
     """Fill in size and sha256 from the files, so a new pack only needs its JSON."""
-<<<<<<< HEAD
     for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []) + index.get("ui", []):
-        for key in ("theme", "icons", "language", "plugin", "manifest", "preview"):
-=======
-    for entry in index.get("themes", []) + index.get("icons", []) + index.get("languages", []) + index.get("plugins", []):
-        for key in ("theme", "icons", "language", "plugin", "preview", "readme"):
->>>>>>> origin/main
+        for key in ("theme", "icons", "language", "plugin", "manifest", "preview", "readme"):
             meta = entry.get(key)
             if not isinstance(meta, dict) or not isinstance(meta.get("url"), str):
                 continue
