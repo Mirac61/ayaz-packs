@@ -4,7 +4,8 @@ Theme, icon and language packs and plugins for [Ayaz](https://github.com/Mirac61
 reads [`index.json`](index.json) when the Themes, Languages or Plugins page is opened. Themes and
 icons are data. A language pack names shell commands, which the editor shows before it installs one.
 A plugin is a WebAssembly program: it gets the selection or file and can replace it, and has no files
-and no network.
+and no network. A UI plugin is JavaScript in a sandbox and asks before it first runs; the sandbox
+has one known gap, see [`PLUGINS.md`](PLUGINS.md).
 
 ## Layout
 
@@ -15,8 +16,13 @@ themes/<id>/preview.png    optional, 480×300
 icons/<id>/icons.json      an icon pack
 icons/<id>/preview.png     optional
 languages/<id>/language.json  a language pack; server, formatter and install commands
+<<<<<<< HEAD
+plugins/<id>/<id>.wasm     a WebAssembly plugin, at most 4 MB, with its Go source
+ui/<id>/plugin.json        a UI plugin: panel, status item, commands, CSS
+=======
 plugins/<id>/<id>.wasm     a plugin, at most 4 MB
 plugins/<id>/README.md     optional, shown when the plugin is opened in the marketplace
+>>>>>>> origin/main
 ```
 
 ## Install a pack
@@ -78,6 +84,11 @@ preview from the theme's own colours.
 
 ## Add a plugin
 
+<<<<<<< HEAD
+See [`PLUGINS.md`](PLUGINS.md). Plugins with their own UI live in `ui/<id>/`, WebAssembly plugins in
+`plugins/<id>/` with their source. The `.wasm` files contain the Go runtime; see
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+=======
 A plugin's source lives in the Ayaz repository under
 [`examples/plugins/<id>`](https://github.com/Mirac61/ayaz/tree/main/examples/plugins). Only the built
 file is kept here. From the Ayaz repository, with this one next to it (the shipped files were built
@@ -91,3 +102,4 @@ GOOS=wasip1 GOARCH=wasm go build -trimpath -ldflags="-s -w -buildid=" \
 Then add the entry to the `plugins` list of `index.json` (`id`, `name`, `version`, `author`,
 `description`, `plugin.url`, and `readme.url` if there is a `README.md`) and run `scripts/check.py` as above. The `.wasm` files contain the Go
 runtime; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+>>>>>>> origin/main

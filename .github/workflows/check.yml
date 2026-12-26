@@ -1,8 +1,10 @@
 name: check
 
+# Pull requests are checked with the script and workflow of main (pull_request_target), so a pull request cannot
+# change the rules it is judged by. Its files are only read, and its Go sources compiled, never run.
 on:
   push:
-  pull_request:
+  pull_request_target:
 
 permissions:
   contents: read
@@ -11,8 +13,29 @@ jobs:
   catalogue:
     name: Catalogue
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      - name: Rules (main for a pull request)
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: The pull request's files, as data
+        if: github.event_name == 'pull_request_target'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          persist-credentials: false
+          allow-unsafe-pr-checkout: true
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.27.4" # the .wasm files must match byte for byte
+          cache: false
       - name: Check index.json against the files
-        run: python3 scripts/check.py
+        env:
+          TREE: ${{ github.event_name == 'pull_request_target' && 'pr' || '.' }}
+        run: python3 -I scripts/check.py --root "$TREE"
+      - name: Check the rules themselves
+        if: github.event_name == 'push'
+        run: python3 -I scripts/test_check.py
